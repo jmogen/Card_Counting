@@ -5,6 +5,13 @@ from typing import List, Optional
 from enum import Enum
 
 
+@dataclass
+class Player:
+    """Represents a player in the game."""
+    strategy: str = "basic"  # can be "basic" or "counting"
+    bankroll: float = 1000.0
+
+
 class GameResult(Enum):
     """Enum for game outcomes."""
     WIN = "win"
@@ -19,27 +26,30 @@ class Card:
     suit: str
     value: str
     blackjack_value: int
-    
-    def __post_init__(self):
-        """Calculate blackjack value after initialization."""
-        self.blackjack_value = self._calculate_blackjack_value()
-    
+
     def _calculate_blackjack_value(self) -> int:
         """Calculate the blackjack value of the card."""
         if self.value == 'ACE':
             return 11
-        elif self.value in ['KING', 'QUEEN', 'JACK']:
+        elif self.value in ['KING', 'QUEEN', 'JACK', 'J', 'Q', 'K']:  # Handle both formats
             return 10
         elif self.value == '10':
             return 10
         else:
-            return int(self.value)
+            try:
+                return int(self.value)
+            except ValueError:
+                return self.blackjack_value  # Fall back to provided value
 
 
 @dataclass
 class Hand:
     """Represents a hand of cards."""
     cards: List[Card]
+    
+    def add_card(self, card: Card) -> None:
+        """Add a card to the hand."""
+        self.cards.append(card)
     
     @property
     def total_value(self) -> int:

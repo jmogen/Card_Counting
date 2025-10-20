@@ -6,6 +6,13 @@ from typing import Dict, List, Optional
 from models import Card
 
 
+def draw_card(deck: List[Card]) -> Card:
+    """Draw a card from the deck."""
+    if not deck:
+        raise ValueError("Deck is empty")
+    return deck.pop()
+
+
 class DeckAPI:
     """Interface for the deck of cards API."""
     
