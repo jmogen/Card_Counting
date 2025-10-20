@@ -1,29 +1,43 @@
-from types import NoneType
 import requests
 import numpy as np
 import pandas as pd 
 import matplotlib.pyplot as plt
 import sqlite3 as sql
+from typing import Dict, List, Tuple, Optional
+import logging
+from dataclasses import dataclass
 
-def generate_deck(count):
-    response = requests.post(f"https://deckofcardsapi.com/api/deck/new/shuffle/?deck_count={count}")
-    data = response.json()
-    deckid = data['deck_id']
-    return deckid
+def generate_deck(count: int) -> str:
+    """Generate a new shuffled deck."""
+    try:
+        response = requests.post(f"https://deckofcardsapi.com/api/deck/new/shuffle/?deck_count={count}")
+        response.raise_for_status()
+        data = response.json()
+        return data['deck_id']
+    except requests.exceptions.RequestException as e:
+        logging.error(f"Failed to generate deck: {e}")
+        raise
+    except KeyError as e:
+        logging.error(f"Invalid deck response: {e}")
+        raise
 
-def draw_card(deckid, cards):
-    
-    #response.raise_for_status()  # raises exception when not a 2xx response
-    #print(response.status_code)
+def draw_card(deckid: str, cards: int) -> Dict:
+    """Draw cards from the deck with proper error handling."""
     try:
         response = requests.post(f"https://deckofcardsapi.com/api/deck/{deckid}/draw/?count={cards}")
+        response.raise_for_status()
         data = response.json()
-        # if data['cards'] == NoneType or data['cards'][0] == NoneType:
-        #     print("BUG:", data)
-        #     exit()
+        
+        if not data.get('cards') or not data['cards']:
+            raise ValueError("No cards returned from API")
+        
         return data
-    except:
-        draw_card(deckid, cards)
+    except requests.exceptions.RequestException as e:
+        logging.error(f"API request failed: {e}")
+        raise
+    except (KeyError, ValueError) as e:
+        logging.error(f"Invalid API response: {e}")
+        raise
     # if response.status_code == 200:
     #     data = response.json()
     #     return data 
@@ -31,35 +45,50 @@ def draw_card(deckid, cards):
     #     draw_card(deckid, cards)
         
 
-def return_card(deckid, card):
-    requests.post(f"https://deckofcardsapi.com/api/deck/{deckid}/return/?cards={card}")
-    return None
+def return_card(deckid: str, card: str) -> None:
+    """Return a card to the deck."""
+    try:
+        response = requests.post(f"https://deckofcardsapi.com/api/deck/{deckid}/return/?cards={card}")
+        response.raise_for_status()
+    except requests.exceptions.RequestException as e:
+        logging.error(f"Failed to return card: {e}")
+        raise
 
-def reshuffle(deckid):
-    requests.post(f"https://deckofcardsapi.com/api/deck/{deckid}/shuffle")
-    return 0
+def reshuffle(deckid: str) -> None:
+    """Reshuffle the deck."""
+    try:
+        response = requests.post(f"https://deckofcardsapi.com/api/deck/{deckid}/shuffle")
+        response.raise_for_status()
+    except requests.exceptions.RequestException as e:
+        logging.error(f"Failed to reshuffle deck: {e}")
+        raise
 
-def convert(data):
-    if data[0] == 'A':
+def convert(card_code: str) -> int:
+    """Convert card code to blackjack value."""
+    if not card_code or len(card_code) < 1:
+        raise ValueError("Invalid card code")
+    
+    first_char = card_code[0]
+    
+    if first_char == 'A':
         return 11
-    if data[0] == 'K':
+    elif first_char in ['K', 'Q', 'J']:
         return 10
-    if data[0] == 'Q':
+    elif first_char == '0':  # 10 card
         return 10
-    if data[0] == 'J':
-        return 10
-    if data[0] == '0':
-        return 10
+    elif first_char.isdigit() and 2 <= int(first_char) <= 9:
+        return int(first_char)
     else:
-        return int(data[0])
+        raise ValueError(f"Invalid card code: {card_code}")
 
-def count(x):
-    if x < 7:
-        return(1)
-    elif x > 9:
-        return(-1)
+def count(card_value: int) -> int:
+    """Calculate Hi-Lo count value for a card."""
+    if card_value < 7:
+        return 1
+    elif card_value > 9:
+        return -1
     else:
-        return(0)
+        return 0
 
 #d31xyjxoan40
 
@@ -198,6 +227,11 @@ def automated_play():
             print("Games Lost %: ", (lost)/(won+lost+draw))
             print("Games Drawn %: ", (draw)/(won+lost+draw))
 
+            # Initialize data DataFrame if it doesn't exist
+            if 'data' not in globals():
+                global data
+                data = pd.DataFrame()
+            
             data[f'Test {rounds}'] = win_results
             plt.plot(np.arange(data.shape[0]), data[f'Test {rounds}'], color='black', alpha=0.2)
             rounds += 1
@@ -291,42 +325,45 @@ def automated_play():
 
 # this was originally going to generate seperate tables based on the number of games played in the simulation
 # I have realized it is likely less logic intensive if I simply use one large table and filter by number of rows when I plot the data later
-def database_gen(games):
-    games = 'Games_'+str(games)
+def database_gen(games: int) -> None:
+    """Create a database table for storing game results."""
+    table_name = f'Games_{games}'
     con = sql.connect('game_data_storage.db')
     cur = con.cursor()
-    cur.execute("CREATE TABLE IF NOT EXISTS " + f"{games} " + "(Simulation_1 text)")
+    
+    # Use parameterized query to prevent SQL injection
+    cur.execute("CREATE TABLE IF NOT EXISTS ? (Simulation_1 text)", (table_name,))
     
     con.commit()
-    cur.execute("SELECT * FROM " + f"{games}")
+    cur.execute("SELECT * FROM ?", (table_name,))
     items = cur.fetchall()
     print(items)
     con.close()
     print("Table Created")
 
-def insert_entry(games, win_results):
-    games = 'Games_'+str(games)
+def insert_entry(games: int, win_results: List[float]) -> None:
+    """Insert game results into the database."""
+    table_name = f'Games_{games}'
     con = sql.connect('game_data_storage.db')
     cur = con.cursor()
-    items = cur.fetchall()
-    print ('TEST', items)
-    cursor = con.execute("SELECT * FROM " + f"{games}")
+    
+    # Get existing columns
+    cursor = con.execute("SELECT * FROM ?", (table_name,))
     names = list(map(lambda x: x[0], cursor.description))
     
-    names = str(int(names[-1][-1])+1)
-    if not items:
-        names = '1'
+    # Determine next simulation number
+    if not names:
+        sim_number = '1'
     else:
-        cur.execute("ALTER TABLE " + f"{games}" + " ADD COLUMN " + f'Simulation_{names}' + " text")
-    print(names)
-    for item in win_results:
-        item = str(item)
-        print("INSERT INTO " + f"{games} " + f'(Simulation_{names}) ' + "VALUES " + f"{item}")
-        cur.execute("INSERT INTO " + f"{games} " + f'(Simulation_{names}) ' + "VALUES " + f"{item}")
+        sim_number = str(int(names[-1].split('_')[-1]) + 1)
     
-    items = cur.fetchall()
-    print(items)
-
+    # Add new column if needed
+    cur.execute("ALTER TABLE ? ADD COLUMN ? text", (table_name, f'Simulation_{sim_number}'))
+    
+    # Insert results
+    for item in win_results:
+        cur.execute("INSERT INTO ? (?) VALUES (?)", (table_name, f'Simulation_{sim_number}', str(item)))
+    
     con.commit()
     con.close()
 
@@ -464,6 +501,11 @@ def graph_automated_play():
             #if(won+lost+draw != 0):
                 #insert_entry(games_to_play, win_results)
 
+            # Initialize data DataFrame if it doesn't exist
+            if 'data' not in globals():
+                global data
+                data = pd.DataFrame()
+            
             data[f'Test {rounds}'] = win_results
             plt.plot(np.arange(data.shape[0]), data[f'Test {rounds}'], color='black', alpha=0.2)
             rounds += 1
