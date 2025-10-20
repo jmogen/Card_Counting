@@ -59,25 +59,44 @@ class BasicStrategy:
     
     @staticmethod
     def _soft_hand_strategy(player_total: int, dealer_value: int) -> bool:
-        """Strategy for soft hands."""
-        # Simplified soft hand strategy
+        """Strategy for soft hands - CORRECTED basic strategy."""
         if player_total <= 17:
             return True
         elif player_total == 18:
+            # Hit A7 vs 9,10,A - Stand vs 2,3,4,5,6,7,8
             return dealer_value >= 9
+        elif player_total == 19:
+            # Hit A8 vs 6 - Stand vs all others
+            return dealer_value == 6
+        elif player_total == 20:
+            # Always stand on A9 (soft 20)
+            return False
         else:
+            # A10+ always stand
             return False
     
     @staticmethod
     def _hard_hand_strategy(player_total: int, dealer_value: int) -> bool:
-        """Strategy for hard hands."""
+        """Strategy for hard hands - CORRECTED basic strategy."""
         if player_total <= 11:
             return True
         elif player_total == 12:
-            return dealer_value >= 4 and dealer_value <= 6
-        elif 13 <= player_total <= 16:
+            # Hit on 12 vs 2,3,7,8,9,10,A - Stand vs 4,5,6
+            return dealer_value not in [4, 5, 6]
+        elif player_total == 13:
+            # Hit on 13 vs 7,8,9,10,A - Stand vs 2,3,4,5,6
+            return dealer_value >= 7
+        elif player_total == 14:
+            # Hit on 14 vs 7,8,9,10,A - Stand vs 2,3,4,5,6
+            return dealer_value >= 7
+        elif player_total == 15:
+            # Hit on 15 vs 7,8,9,10,A - Stand vs 2,3,4,5,6
+            return dealer_value >= 7
+        elif player_total == 16:
+            # Hit on 16 vs 7,8,9,10,A - Stand vs 2,3,4,5,6
             return dealer_value >= 7
         else:
+            # 17+ always stand
             return False
 
 

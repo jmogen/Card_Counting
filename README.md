@@ -197,3 +197,31 @@ This project is open source and available under the MIT License.
 - Hi-Lo counting system (industry standard)
 - Basic strategy tables (professional blackjack)
 - Kelly criterion for optimal betting
+
+## Core Files
+- blackjack.py: Main game implementation with optimized logic
+- card_counter.py: Card counting implementation
+- models.py: Data models for cards, hands, and players
+- game_engine.py: Game simulation engine
+- visualization.py: Data visualization tools
+- database.py: Game data persistence
+- strategy_tester.py: Strategy analysis framework
+- test_blackjack.py: Comprehensive test suite
+
+## Features
+- Multiple strategy support (Basic Strategy, Card Counting)
+- Performance analysis and visualization
+- Data persistence for game analysis
+- Configurable number of decks and game rules
+- Comprehensive testing suite
+
+## Usage
+1. Install requirements: `pip install -r requirements.txt`
+2. Run tests: `python -m unittest test_blackjack.py`
+3. Run strategy analysis: `python strategy_tester.py`
+4. View visualizations: `python visualization.py`
+
+## File Cleanup
+- Regularly review and clean up old simulation data
+- Archive or delete outdated visualizations
+- Maintain organized directory structure
