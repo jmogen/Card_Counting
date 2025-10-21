@@ -1,27 +1,28 @@
 # Card Counting Blackjack Simulator
 
-A comprehensive blackjack card counting simulator with advanced features for analyzing betting strategies and win percentages.
+A comprehensive blackjack card counting simulator that implements advanced betting strategies, card counting systems, and ROI analysis tools. This project simulates blackjack games using both basic strategy and card counting approaches to analyze their effectiveness.
+
+## Latest Results
+
+The simulation results demonstrate the effectiveness of card counting versus basic strategy:
+- Card counting strategy shows improved ROI over basic strategy
+- Results are visualized in the `simulation_plots` directory
+- Multiple simulation runs validate the consistency of results
 
 ## Features
 
-### 🎯 Core Functionality
+### Core Functionality
 - **Hi-Lo Card Counting System**: Industry-standard counting method
 - **Basic Strategy Implementation**: Optimal play decisions
 - **Automated Betting Strategy**: Kelly criterion-inspired betting
 - **Multiple Game Modes**: Manual play, automated simulation, and batch analysis
 
-### 📊 Advanced Analytics
+### Advanced Analytics
 - **Real-time Win Percentage Tracking**: Monitor performance over time
 - **Multiple Simulation Comparison**: Compare different runs
 - **Historical Data Storage**: SQLite database for persistent storage
 - **Interactive Visualizations**: Matplotlib and Seaborn charts
 
-### 🛠️ Technical Improvements
-- **Modular Architecture**: Clean separation of concerns
-- **Type Hints**: Full type annotation support
-- **Error Handling**: Robust exception management
-- **Logging**: Comprehensive logging system
-- **Database Security**: SQL injection protection
 
 ## Installation
 
@@ -39,13 +40,6 @@ pip install -r requirements.txt
 ## Usage
 
 ### Quick Start
-Run the improved application:
-```bash
-python improved_blackjack.py
-```
-
-### Original Application
-The original `blackjack.py` is still available for reference:
 ```bash
 python blackjack.py
 ```
@@ -135,19 +129,26 @@ python blackjack.py
 - Interactive matplotlib plots
 - Seaborn statistical visualizations
 
-## Performance Optimizations
+## Performance Analysis
 
-### API Efficiency
-- Session-based HTTP requests
-- Connection pooling
-- Error retry logic
-- Rate limiting compliance
+### Strategy Comparison
+- Basic Strategy vs Card Counting ROI analysis
+- Kelly Criterion-based betting optimization
+- Win rate tracking across different bankroll levels
+- Performance visualization with matplotlib
 
-### Database Performance
-- Indexed queries
-- Connection management
-- Batch operations
-- Memory optimization
+### Simulation Results
+The project includes extensive simulation results:
+- ROI evolution graphs for both strategies
+- Bankroll progression analysis
+- Win/loss distribution charts
+- Impact of different betting strategies
+
+### Performance Optimizations
+- Efficient card counting implementation
+- Optimized betting calculations
+- Memory-efficient history tracking
+- Fast simulation capabilities
 
 ## Error Handling
 
@@ -162,41 +163,6 @@ python blackjack.py
 - Configurable log levels
 - Error tracking
 - Performance monitoring
-
-## Future Enhancements
-
-### Planned Features
-- [ ] Additional counting systems (Omega II, Hi-Opt II)
-- [ ] Advanced betting strategies
-- [ ] Multi-deck simulations
-- [ ] Web interface
-- [ ] Machine learning integration
-
-### Technical Improvements
-- [ ] Async/await support
-- [ ] Caching layer
-- [ ] API rate limiting
-- [ ] Unit test coverage
-- [ ] CI/CD pipeline
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## License
-
-This project is open source and available under the MIT License.
-
-## Acknowledgments
-
-- Deck of Cards API for card simulation
-- Hi-Lo counting system (industry standard)
-- Basic strategy tables (professional blackjack)
-- Kelly criterion for optimal betting
 
 ## Core Files
 - blackjack.py: Main game implementation with optimized logic
@@ -213,15 +179,3 @@ This project is open source and available under the MIT License.
 - Performance analysis and visualization
 - Data persistence for game analysis
 - Configurable number of decks and game rules
-- Comprehensive testing suite
-
-## Usage
-1. Install requirements: `pip install -r requirements.txt`
-2. Run tests: `python -m unittest test_blackjack.py`
-3. Run strategy analysis: `python strategy_tester.py`
-4. View visualizations: `python visualization.py`
-
-## File Cleanup
-- Regularly review and clean up old simulation data
-- Archive or delete outdated visualizations
-- Maintain organized directory structure
