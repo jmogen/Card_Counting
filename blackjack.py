@@ -142,6 +142,66 @@ class Blackjack:
     def _can_double(self, hand: Hand) -> bool:
         return len(hand.cards) == 2
 
+    def _should_hit(self, hand: Hand, dealer_up_card: Card, strategy: str) -> bool:
+        """Determine if player should hit based on strategy."""
+        if strategy == "basic":
+            return self._basic_strategy_hit(hand, dealer_up_card)
+        elif strategy == "counting":
+            return self._counting_strategy_hit(hand, dealer_up_card)
+        return self._basic_strategy_hit(hand, dealer_up_card)
+    
+    def _basic_strategy_hit(self, hand: Hand, dealer_up_card: Card) -> bool:
+        """Basic strategy for hitting."""
+        total = hand.total_value
+        dealer_value = dealer_up_card.blackjack_value
+        has_ace = any(card.value == 'ACE' for card in hand.cards)
+        
+        # Bust
+        if total > 21:
+            return False
+            
+        # Hard totals
+        if not has_ace or total <= 11:
+            if total <= 11:
+                return True  # Always hit 11 or less
+            if total == 12:
+                return dealer_value not in [4, 5, 6]  # Stand against 4,5,6
+            if 13 <= total <= 16:
+                return dealer_value >= 7  # Hit against 7 or higher
+            return False  # Stand on 17+
+            
+        # Soft totals
+        else:
+            if total <= 17:
+                return True  # Always hit soft 17 or less
+            if total == 18:
+                return dealer_value >= 9  # Hit soft 18 against 9,10,A
+            return False  # Stand on soft 19+
+    
+    def _counting_strategy_hit(self, hand: Hand, dealer_up_card: Card) -> bool:
+        """Strategy with count-based deviations."""
+        total = hand.total_value
+        dealer_value = dealer_up_card.blackjack_value
+        true_count = self.card_counter.get_true_count(self.get_decks_remaining())
+        
+        # Basic strategy first
+        basic_decision = self._basic_strategy_hit(hand, dealer_up_card)
+        
+        # Count-based deviations
+        if 12 <= total <= 16 and dealer_value >= 7:
+            if true_count > 3:  # More conservative at high counts
+                return False
+                
+        if total == 16 and dealer_value == 10:
+            if true_count > 0:  # Stand on 16 vs 10 at positive counts
+                return False
+                
+        if total == 15 and dealer_value == 10:
+            if true_count >= 4:  # Stand on 15 vs 10 at very high counts
+                return False
+        
+        return basic_decision
+
     def _should_split(self, hand: Hand, dealer_up_card: Card, strategy: str) -> bool:
         if not self._can_split(hand):
             return False
@@ -257,26 +317,28 @@ class Blackjack:
                 return -2 * bet, False
             return 0, False
             
-        # Normal play
+        # Normal play - play out player's hand
         while self._should_hit(player_hand, dealer_hand.cards[0], player.strategy):
             player_hand.add_card(self.deal_card())
             if player_hand.total_value > 21:
-                return -bet, False
+                return -bet, False  # Player busts
                 
-        # Play out dealer's hand if not already done
+        # Play out dealer's hand
         while dealer_hand.total_value < 17:
             dealer_hand.add_card(self.deal_card())
-            
+        
         # Compare hands
-        if dealer_hand.total_value > 21:
-            return bet, True
-        elif player_hand.total_value > dealer_hand.total_value:
-            return bet, True
-        elif player_hand.total_value < dealer_hand.total_value:
-            return -bet, False
-        return 0, False
-
-    def _should_hit(self, player_hand: Hand, dealer_up_card: Card, strategy: str) -> bool:
+        player_total = player_hand.total_value
+        dealer_total = dealer_hand.total_value
+        
+        if dealer_total > 21:
+            return bet, True  # Dealer busts
+        elif player_total > dealer_total:
+            return bet, True  # Player wins even money
+        elif player_total < dealer_total:
+            return -bet, False  # Player loses
+        else:
+            return 0, False  # Push    def _should_hit(self, player_hand: Hand, dealer_up_card: Card, strategy: str) -> bool:
         if strategy == "basic":
             return self._basic_strategy(player_hand, dealer_up_card)
         elif strategy == "counting":
@@ -300,26 +362,52 @@ class Blackjack:
         true_count = self.card_counter.get_true_count(decks_remaining)
         basic_decision = self._basic_strategy(player_hand, dealer_up_card)
         
-        # Enhanced strategy deviations based on true count
         player_value = player_hand.total_value
         dealer_value = dealer_up_card.blackjack_value
+        is_soft = any(card.value == 'ACE' for card in player_hand.cards)
         
-        # Stand on 16 vs dealer 10 when count is high
-        if true_count > 0 and player_value == 16 and dealer_value == 10:
-            return False
+        # Insurance decisions (handled elsewhere)
+        
+        # Hard hand deviations
+        if not is_soft:
+            # 16 vs 10: Stand at +0 or higher
+            if player_value == 16 and dealer_value == 10 and true_count >= 0:
+                return False
+                
+            # 15 vs 10: Stand at +3 or higher
+            if player_value == 15 and dealer_value == 10 and true_count >= 3:
+                return False
+                
+            # 13 or 14 vs 10: Stand at +4 or higher
+            if player_value in [13, 14] and dealer_value == 10 and true_count >= 4:
+                return False
+                
+            # 12 vs 3: Stand at +2 or higher
+            if player_value == 12 and dealer_value == 3 and true_count >= 2:
+                return False
+                
+            # 12 vs 2: Stand at +3 or higher
+            if player_value == 12 and dealer_value == 2 and true_count >= 3:
+                return False
+                
+            # 16 vs 9: Stand at +5 or higher
+            if player_value == 16 and dealer_value == 9 and true_count >= 5:
+                return False
+                
+            # 12 vs 4: Hit at -2 or lower
+            if player_value == 12 and dealer_value == 4 and true_count <= -2:
+                return True
+        
+        # Soft hand deviations
+        else:
+            # Soft 19 vs 6: Double (or hit) at +1 or higher
+            if player_value == 19 and dealer_value == 6 and true_count >= 1:
+                return True
             
-        # Stand on 15 vs dealer 10 when count is very high
-        if true_count >= 4 and player_value == 15 and dealer_value == 10:
-            return False
-            
-        # Stand on 12-16 vs dealer 2-6 when count is high
-        if true_count >= 3 and 12 <= player_value <= 16 and 2 <= dealer_value <= 6:
-            return False
-            
-        # Hit on 12 vs dealer 4-6 when count is very negative
-        if true_count <= -2 and player_value == 12 and 4 <= dealer_value <= 6:
-            return True
-            
+            # Soft 17 vs 2: Double (or hit) at +1 or higher
+            if player_value == 17 and dealer_value == 2 and true_count >= 1:
+                return True
+                
         return basic_decision
 
 
@@ -347,17 +435,27 @@ def run_simulation(num_hands: int = 1000,
         decks_remaining = game.get_decks_remaining()
         true_count = game.card_counter.get_true_count(decks_remaining)
         
-        # Enhanced betting strategy
+        # More conservative betting strategy
         if true_count <= 0:
-            # Minimum bet for negative counts
+            # Minimum bet for negative or neutral counts
             bet = base_bet
         else:
-            # Exponential betting increase for positive counts
-            # Using a modified Kelly criterion approach
-            advantage = (true_count * 0.5) / 100  # Approximate advantage per unit count
-            kelly_fraction = 0.5  # Being conservative with half Kelly
+            # Calculate advantage based on true count
+            # Conservative estimate: each true count point is worth about 0.5%
+            advantage = (true_count * 0.5) / 100
+            
+            # Use quarter Kelly for more conservative growth
+            kelly_fraction = 0.25
+            
+            # Calculate optimal bet using fractional Kelly
             optimal_bet = player.bankroll * advantage * kelly_fraction
-            bet = max(base_bet, min(optimal_bet, base_bet * (2 ** true_count)))
+            
+            # Progressive betting with tighter limits
+            spread = min(4, 1 + true_count * 0.5)  # More conservative spread
+            max_bet = base_bet * spread
+            
+            # Use the smaller of Kelly bet and maximum bet
+            bet = min(max(base_bet, optimal_bet), max_bet)
         
         # Can't bet more than we have
         bet = min(bet, player.bankroll)

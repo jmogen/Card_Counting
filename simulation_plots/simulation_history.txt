@@ -61,3 +61,17 @@ Simulation run on 20251021_133145:
 - Card Counting final win rate: 43.16%
 - Files: strategy_comparison_v9_5000hands_10.0bet.png
 --------------------------------------------------
+
+Simulation run on 20251021_133933:
+- Parameters: 5000 hands, $10.00 base bet
+- Basic Strategy final win rate: 42.02%
+- Card Counting final win rate: 42.44%
+- Files: strategy_comparison_v10_5000hands_10.0bet.png
+--------------------------------------------------
+
+Simulation run on 20251021_135002:
+- Parameters: 5000 hands, $10.00 base bet
+- Basic Strategy final win rate: 42.34%
+- Card Counting final win rate: 42.78%
+- Files: strategy_comparison_v11_5000hands_10.0bet.png
+--------------------------------------------------
