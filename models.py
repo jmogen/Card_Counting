@@ -44,7 +44,7 @@ class Card:
 
 @dataclass
 class Hand:
-    """Represents a hand of cards."""
+    """Represents a hand of cards with proper soft/hard total handling."""
     cards: List[Card]
     
     def add_card(self, card: Card) -> None:
@@ -52,17 +52,37 @@ class Hand:
         self.cards.append(card)
     
     @property
+    def ace_count(self) -> int:
+        """Count number of aces in hand."""
+        return sum(1 for card in self.cards if card.value == 'ACE')
+    
+    @property 
+    def is_soft(self) -> bool:
+        """Check if hand is soft (contains an ace counted as 11)."""
+        if self.ace_count == 0:
+            return False
+            
+        # Calculate total treating one ace as 11 and others as 1
+        non_ace_total = sum(card.blackjack_value for card in self.cards if card.value != 'ACE')
+        ace_contribution = 11 + (self.ace_count - 1)
+        
+        return non_ace_total + ace_contribution <= 21
+    
+    @property
     def total_value(self) -> int:
-        """Calculate total hand value with ace handling."""
-        total = sum(card.blackjack_value for card in self.cards)
-        aces = sum(1 for card in self.cards if card.value == 'ACE')
+        """Calculate optimal total hand value with ace handling."""
+        if not self.ace_count:
+            return sum(card.blackjack_value for card in self.cards)
+            
+        # Calculate base total treating aces as 1
+        non_ace_total = sum(card.blackjack_value for card in self.cards if card.value != 'ACE')
         
-        # Adjust for aces (convert 11 to 1 if needed)
-        while total > 21 and aces > 0:
-            total -= 10
-            aces -= 1
+        # Try using one ace as 11 if possible
+        if non_ace_total + 11 + (self.ace_count - 1) <= 21:
+            return non_ace_total + 11 + (self.ace_count - 1)
         
-        return total
+        # Otherwise use all aces as 1
+        return non_ace_total + self.ace_count
     
     @property
     def is_bust(self) -> bool:
@@ -71,8 +91,10 @@ class Hand:
     
     @property
     def is_blackjack(self) -> bool:
-        """Check if hand is blackjack (21 with exactly 2 cards)."""
-        return self.total_value == 21 and len(self.cards) == 2
+        """Check if hand is natural blackjack (A + 10 with exactly 2 cards)."""
+        if len(self.cards) != 2:
+            return False
+        return self.ace_count == 1 and any(card.blackjack_value == 10 for card in self.cards)
 
 
 @dataclass

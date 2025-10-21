@@ -96,6 +96,44 @@ class SimulationVisualizer:
         plt.tight_layout()
         plt.show()
     
+    def plot_roi_evolution(self, money_history: List[int], 
+                           title: str = "ROI Evolution",
+                           save_path: str = None) -> None:
+        """Plot Return on Investment (ROI) over time."""
+        plt.figure(figsize=self.fig_size)
+        
+        if not money_history:
+            return
+            
+        initial_investment = money_history[0]
+        roi_history = [(money - initial_investment) / initial_investment * 100 
+                      for money in money_history]
+        games = np.arange(len(roi_history))
+        
+        plt.plot(games, roi_history, linewidth=2, color='purple', alpha=0.8)
+        plt.fill_between(games, roi_history, 0, 
+                        where=[r >= 0 for r in roi_history],
+                        color='green', alpha=0.3)
+        plt.fill_between(games, roi_history, 0,
+                        where=[r < 0 for r in roi_history],
+                        color='red', alpha=0.3)
+        
+        # Add break-even line
+        plt.axhline(y=0, color='black', linestyle='--', 
+                   alpha=0.7, label='Break Even')
+        
+        plt.title(title, fontsize=16, fontweight='bold')
+        plt.xlabel('Games Played', fontsize=12)
+        plt.ylabel('ROI (%)', fontsize=12)
+        plt.legend()
+        plt.grid(True, alpha=0.3)
+        plt.tight_layout()
+        
+        if save_path:
+            plt.savefig(save_path)
+        plt.show()
+        plt.close()
+
     def plot_count_distribution(self, counts: List[int], 
                               title: str = "Card Count Distribution") -> None:
         """Plot distribution of card counts."""
