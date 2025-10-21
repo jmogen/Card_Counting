@@ -1,0 +1,1824 @@
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 33.0%, Bankroll $9868.91
+INFO:root:Hand 200: Win Rate 34.5%, Bankroll $9616.63
+INFO:root:Hand 300: Win Rate 37.3%, Bankroll $9541.34
+INFO:root:Hand 400: Win Rate 39.5%, Bankroll $9642.88
+INFO:root:Hand 500: Win Rate 40.6%, Bankroll $9678.28
+INFO:root:Hand 600: Win Rate 41.7%, Bankroll $9782.92
+INFO:root:Hand 700: Win Rate 42.4%, Bankroll $9811.97
+INFO:root:Hand 800: Win Rate 42.6%, Bankroll $9816.85
+INFO:root:Hand 900: Win Rate 42.0%, Bankroll $9642.81
+INFO:root:Hand 1000: Win Rate 40.9%, Bankroll $9287.24
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 40.9
+INFO:root:Total Profit: -712.7561054984569
+INFO:root:Final Bankroll: 9287.243894501531
+INFO:root:Max Bankroll: 10095.02966169633
+INFO:root:Min Bankroll: 9287.243894501531
+INFO:root:Return on Investment: -7.127561054984569
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 39.0%, Bankroll $9983.25
+INFO:root:Hand 200: Win Rate 38.5%, Bankroll $9860.76
+INFO:root:Hand 300: Win Rate 39.0%, Bankroll $9697.70
+INFO:root:Hand 400: Win Rate 42.2%, Bankroll $9842.20
+INFO:root:Hand 500: Win Rate 44.0%, Bankroll $10243.19
+INFO:root:Hand 600: Win Rate 42.8%, Bankroll $9901.86
+INFO:root:Hand 700: Win Rate 43.4%, Bankroll $9970.35
+INFO:root:Hand 800: Win Rate 43.2%, Bankroll $9845.85
+INFO:root:Hand 900: Win Rate 42.6%, Bankroll $9676.40
+INFO:root:Hand 1000: Win Rate 42.2%, Bankroll $9261.60
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 42.199999999999996
+INFO:root:Total Profit: -738.4007704963249
+INFO:root:Final Bankroll: 9261.599229503663
+INFO:root:Max Bankroll: 10272.955714376421
+INFO:root:Min Bankroll: 9157.721853687046
+INFO:root:Return on Investment: -7.384007704963248
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 46.0%, Bankroll $10010.73
+INFO:root:Hand 200: Win Rate 46.0%, Bankroll $10179.91
+INFO:root:Hand 300: Win Rate 43.7%, Bankroll $10132.85
+INFO:root:Hand 400: Win Rate 42.5%, Bankroll $9991.38
+INFO:root:Hand 500: Win Rate 42.4%, Bankroll $9945.58
+INFO:root:Hand 600: Win Rate 42.0%, Bankroll $10093.38
+INFO:root:Hand 700: Win Rate 42.7%, Bankroll $10691.33
+INFO:root:Hand 800: Win Rate 42.6%, Bankroll $10697.57
+INFO:root:Hand 900: Win Rate 41.9%, Bankroll $10358.70
+INFO:root:Hand 1000: Win Rate 41.8%, Bankroll $10246.70
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 41.8
+INFO:root:Total Profit: 246.69998748799466
+INFO:root:Final Bankroll: 10246.699987488004
+INFO:root:Max Bankroll: 10761.27851590697
+INFO:root:Min Bankroll: 9649.04866130794
+INFO:root:Return on Investment: 2.4669998748799467
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 41.0%, Bankroll $9948.19
+INFO:root:Hand 200: Win Rate 45.5%, Bankroll $9985.63
+INFO:root:Hand 300: Win Rate 43.3%, Bankroll $9847.62
+INFO:root:Hand 400: Win Rate 44.8%, Bankroll $9942.76
+INFO:root:Hand 500: Win Rate 45.8%, Bankroll $10017.81
+INFO:root:Hand 600: Win Rate 45.2%, Bankroll $9753.56
+INFO:root:Hand 700: Win Rate 45.1%, Bankroll $9784.49
+INFO:root:Hand 800: Win Rate 44.5%, Bankroll $9751.30
+INFO:root:Hand 900: Win Rate 43.8%, Bankroll $9483.32
+INFO:root:Hand 1000: Win Rate 42.2%, Bankroll $9023.11
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 42.199999999999996
+INFO:root:Total Profit: -976.8906518984159
+INFO:root:Final Bankroll: 9023.109348101574
+INFO:root:Max Bankroll: 10047.73322967302
+INFO:root:Min Bankroll: 9023.109348101574
+INFO:root:Return on Investment: -9.768906518984158
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 43.0%, Bankroll $10023.50
+INFO:root:Hand 200: Win Rate 42.5%, Bankroll $10006.26
+INFO:root:Hand 300: Win Rate 40.7%, Bankroll $9909.10
+INFO:root:Hand 400: Win Rate 40.2%, Bankroll $9818.28
+INFO:root:Hand 500: Win Rate 42.0%, Bankroll $10042.40
+INFO:root:Hand 600: Win Rate 41.3%, Bankroll $9914.45
+INFO:root:Hand 700: Win Rate 40.7%, Bankroll $9767.41
+INFO:root:Hand 800: Win Rate 40.8%, Bankroll $9571.62
+INFO:root:Hand 900: Win Rate 40.6%, Bankroll $9445.91
+INFO:root:Hand 1000: Win Rate 40.0%, Bankroll $8865.18
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 40.0
+INFO:root:Total Profit: -1134.821640078724
+INFO:root:Final Bankroll: 8865.178359921256
+INFO:root:Max Bankroll: 10196.289265876963
+INFO:root:Min Bankroll: 8817.674245789922
+INFO:root:Return on Investment: -11.348216400787239
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 43.0%, Bankroll $10258.40
+INFO:root:Hand 200: Win Rate 44.5%, Bankroll $10428.48
+INFO:root:Hand 300: Win Rate 42.3%, Bankroll $10331.16
+INFO:root:Hand 400: Win Rate 42.2%, Bankroll $10294.15
+INFO:root:Hand 500: Win Rate 40.6%, Bankroll $9964.28
+INFO:root:Hand 600: Win Rate 39.8%, Bankroll $9846.71
+INFO:root:Hand 700: Win Rate 39.4%, Bankroll $9665.54
+INFO:root:Hand 800: Win Rate 40.0%, Bankroll $9665.16
+INFO:root:Hand 900: Win Rate 39.9%, Bankroll $9571.07
+INFO:root:Hand 1000: Win Rate 39.9%, Bankroll $9509.79
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 39.900000000000006
+INFO:root:Total Profit: -490.2065230463266
+INFO:root:Final Bankroll: 9509.79347695367
+INFO:root:Max Bankroll: 10453.481192318506
+INFO:root:Min Bankroll: 9412.712082700913
+INFO:root:Return on Investment: -4.902065230463266
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 45.0%, Bankroll $10119.15
+INFO:root:Hand 200: Win Rate 44.0%, Bankroll $10332.37
+INFO:root:Hand 300: Win Rate 43.3%, Bankroll $10299.89
+INFO:root:Hand 400: Win Rate 42.2%, Bankroll $9848.12
+INFO:root:Hand 500: Win Rate 41.8%, Bankroll $9781.17
+INFO:root:Hand 600: Win Rate 40.8%, Bankroll $9691.18
+INFO:root:Hand 700: Win Rate 40.0%, Bankroll $8840.55
+INFO:root:Hand 800: Win Rate 39.6%, Bankroll $8634.96
+INFO:root:Hand 900: Win Rate 38.8%, Bankroll $7972.90
+INFO:root:Hand 1000: Win Rate 39.3%, Bankroll $7800.24
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 39.300000000000004
+INFO:root:Total Profit: -2199.7610703731
+INFO:root:Final Bankroll: 7800.238929626903
+INFO:root:Max Bankroll: 10536.127183277247
+INFO:root:Min Bankroll: 7655.130307611409
+INFO:root:Return on Investment: -21.997610703731002
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 39.0%, Bankroll $9838.65
+INFO:root:Hand 200: Win Rate 44.5%, Bankroll $10079.69
+INFO:root:Hand 300: Win Rate 43.3%, Bankroll $9986.46
+INFO:root:Hand 400: Win Rate 47.2%, Bankroll $10382.73
+INFO:root:Hand 500: Win Rate 44.6%, Bankroll $10025.31
+INFO:root:Hand 600: Win Rate 44.2%, Bankroll $10332.57
+INFO:root:Hand 700: Win Rate 44.9%, Bankroll $10604.97
+INFO:root:Hand 800: Win Rate 44.0%, Bankroll $10139.24
+INFO:root:Hand 900: Win Rate 43.7%, Bankroll $9933.92
+INFO:root:Hand 1000: Win Rate 42.9%, Bankroll $9784.24
+INFO:root:Hands Played: 1000
+INFO:root:Win Rate: 42.9
+INFO:root:Total Profit: -215.76182796395273
+INFO:root:Final Bankroll: 9784.238172036048
+INFO:root:Max Bankroll: 10688.88216214003
+INFO:root:Min Bankroll: 9713.255764238102
+INFO:root:Return on Investment: -2.1576182796395273
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 39.0%, Bankroll $9977.81
+INFO:root:Hand 200: Win Rate 40.5%, Bankroll $9898.48
+INFO:root:Hand 300: Win Rate 40.7%, Bankroll $9814.93
+INFO:root:Hand 400: Win Rate 40.5%, Bankroll $9552.65
+INFO:root:Hand 500: Win Rate 39.8%, Bankroll $9545.94
+INFO:root:Hand 600: Win Rate 40.8%, Bankroll $9733.87
+INFO:root:Hand 700: Win Rate 41.3%, Bankroll $9623.39
+INFO:root:Hand 800: Win Rate 41.4%, Bankroll $9620.98
+INFO:root:Hand 900: Win Rate 41.4%, Bankroll $9397.97
+INFO:root:Hand 1000: Win Rate 42.0%, Bankroll $9474.23
+INFO:root:Hand 1100: Win Rate 41.7%, Bankroll $9192.92
+INFO:root:Hand 1200: Win Rate 41.5%, Bankroll $8994.45
+INFO:root:Hand 1300: Win Rate 41.7%, Bankroll $8912.27
+INFO:root:Hand 1400: Win Rate 40.9%, Bankroll $8554.14
+INFO:root:Hand 1500: Win Rate 40.9%, Bankroll $8515.90
+INFO:root:Hand 1600: Win Rate 40.6%, Bankroll $8380.50
+INFO:root:Hand 1700: Win Rate 40.4%, Bankroll $8286.40
+INFO:root:Hand 1800: Win Rate 40.3%, Bankroll $7844.40
+INFO:root:Hand 1900: Win Rate 40.7%, Bankroll $7797.28
+INFO:root:Hand 2000: Win Rate 40.6%, Bankroll $7739.38
+INFO:root:Hand 2100: Win Rate 40.2%, Bankroll $7267.15
+INFO:root:Hand 2200: Win Rate 40.0%, Bankroll $7074.18
+INFO:root:Hand 2300: Win Rate 40.0%, Bankroll $6875.40
+INFO:root:Hand 2400: Win Rate 39.8%, Bankroll $6702.47
+INFO:root:Hand 2500: Win Rate 40.1%, Bankroll $6687.04
+INFO:root:Hand 2600: Win Rate 40.4%, Bankroll $6727.97
+INFO:root:Hand 2700: Win Rate 40.7%, Bankroll $7101.30
+INFO:root:Hand 2800: Win Rate 40.8%, Bankroll $7008.34
+INFO:root:Hand 2900: Win Rate 41.1%, Bankroll $7117.37
+INFO:root:Hand 3000: Win Rate 40.8%, Bankroll $6882.27
+INFO:root:Hand 3100: Win Rate 40.5%, Bankroll $6185.27
+INFO:root:Hand 3200: Win Rate 40.4%, Bankroll $5357.11
+INFO:root:Hand 3300: Win Rate 40.5%, Bankroll $5192.44
+INFO:root:Hand 3400: Win Rate 40.7%, Bankroll $5701.15
+INFO:root:Hand 3500: Win Rate 40.8%, Bankroll $5959.56
+INFO:root:Hand 3600: Win Rate 40.8%, Bankroll $5735.88
+INFO:root:Hand 3700: Win Rate 40.9%, Bankroll $5872.02
+INFO:root:Hand 3800: Win Rate 40.8%, Bankroll $5675.35
+INFO:root:Hand 3900: Win Rate 40.8%, Bankroll $5799.47
+INFO:root:Hand 4000: Win Rate 40.9%, Bankroll $5555.19
+INFO:root:Hand 4100: Win Rate 40.8%, Bankroll $5400.81
+INFO:root:Hand 4200: Win Rate 40.9%, Bankroll $5712.46
+INFO:root:Hand 4300: Win Rate 41.0%, Bankroll $5504.67
+INFO:root:Hand 4400: Win Rate 41.0%, Bankroll $5120.80
+INFO:root:Hand 4500: Win Rate 41.0%, Bankroll $5055.42
+INFO:root:Hand 4600: Win Rate 41.0%, Bankroll $4695.75
+INFO:root:Hand 4700: Win Rate 41.1%, Bankroll $4964.63
+INFO:root:Hand 4800: Win Rate 41.2%, Bankroll $5464.20
+INFO:root:Hand 4900: Win Rate 41.3%, Bankroll $5744.38
+INFO:root:Hand 5000: Win Rate 41.3%, Bankroll $5528.30
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.28
+INFO:root:Total Profit: -4471.700697357216
+INFO:root:Final Bankroll: 5528.299302642788
+INFO:root:Max Bankroll: 10102.860576904239
+INFO:root:Min Bankroll: 4582.376683273472
+INFO:root:Return on Investment: -44.71700697357216
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 43.0%, Bankroll $10054.75
+INFO:root:Hand 200: Win Rate 44.0%, Bankroll $9865.48
+INFO:root:Hand 300: Win Rate 44.0%, Bankroll $9982.38
+INFO:root:Hand 400: Win Rate 42.0%, Bankroll $9599.43
+INFO:root:Hand 500: Win Rate 42.4%, Bankroll $9664.74
+INFO:root:Hand 600: Win Rate 41.2%, Bankroll $9314.16
+INFO:root:Hand 700: Win Rate 41.7%, Bankroll $9318.66
+INFO:root:Hand 800: Win Rate 41.0%, Bankroll $9090.57
+INFO:root:Hand 900: Win Rate 40.8%, Bankroll $8688.54
+INFO:root:Hand 1000: Win Rate 41.7%, Bankroll $8798.02
+INFO:root:Hand 1100: Win Rate 41.0%, Bankroll $8419.26
+INFO:root:Hand 1200: Win Rate 40.2%, Bankroll $8058.79
+INFO:root:Hand 1300: Win Rate 40.3%, Bankroll $8100.55
+INFO:root:Hand 1400: Win Rate 39.8%, Bankroll $7814.52
+INFO:root:Hand 1500: Win Rate 39.9%, Bankroll $7715.13
+INFO:root:Hand 1600: Win Rate 40.2%, Bankroll $7874.10
+INFO:root:Hand 1700: Win Rate 40.1%, Bankroll $7737.62
+INFO:root:Hand 1800: Win Rate 40.6%, Bankroll $7995.09
+INFO:root:Hand 1900: Win Rate 40.3%, Bankroll $7700.45
+INFO:root:Hand 2000: Win Rate 40.8%, Bankroll $8183.25
+INFO:root:Hand 2100: Win Rate 40.6%, Bankroll $8065.06
+INFO:root:Hand 2200: Win Rate 40.7%, Bankroll $8075.19
+INFO:root:Hand 2300: Win Rate 40.7%, Bankroll $8243.36
+INFO:root:Hand 2400: Win Rate 40.8%, Bankroll $8293.58
+INFO:root:Hand 2500: Win Rate 40.9%, Bankroll $8129.22
+INFO:root:Hand 2600: Win Rate 41.2%, Bankroll $8315.99
+INFO:root:Hand 2700: Win Rate 41.2%, Bankroll $8273.14
+INFO:root:Hand 2800: Win Rate 41.1%, Bankroll $8121.78
+INFO:root:Hand 2900: Win Rate 41.3%, Bankroll $8138.60
+INFO:root:Hand 3000: Win Rate 41.2%, Bankroll $7999.12
+INFO:root:Hand 3100: Win Rate 41.4%, Bankroll $8012.71
+INFO:root:Hand 3200: Win Rate 41.2%, Bankroll $7634.12
+INFO:root:Hand 3300: Win Rate 41.3%, Bankroll $7333.28
+INFO:root:Hand 3400: Win Rate 41.3%, Bankroll $7352.49
+INFO:root:Hand 3500: Win Rate 41.2%, Bankroll $7242.36
+INFO:root:Hand 3600: Win Rate 41.3%, Bankroll $7242.31
+INFO:root:Hand 3700: Win Rate 41.5%, Bankroll $7496.21
+INFO:root:Hand 3800: Win Rate 41.6%, Bankroll $7550.98
+INFO:root:Hand 3900: Win Rate 41.6%, Bankroll $7472.68
+INFO:root:Hand 4000: Win Rate 41.5%, Bankroll $7413.18
+INFO:root:Hand 4100: Win Rate 41.7%, Bankroll $7548.09
+INFO:root:Hand 4200: Win Rate 41.7%, Bankroll $7523.16
+INFO:root:Hand 4300: Win Rate 41.8%, Bankroll $7500.79
+INFO:root:Hand 4400: Win Rate 41.7%, Bankroll $7228.18
+INFO:root:Hand 4500: Win Rate 41.6%, Bankroll $6901.09
+INFO:root:Hand 4600: Win Rate 41.7%, Bankroll $6907.43
+INFO:root:Hand 4700: Win Rate 41.9%, Bankroll $7139.10
+INFO:root:Hand 4800: Win Rate 41.8%, Bankroll $6943.52
+INFO:root:Hand 4900: Win Rate 41.7%, Bankroll $6813.93
+INFO:root:Hand 5000: Win Rate 41.6%, Bankroll $6626.45
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.56
+INFO:root:Total Profit: -3373.545028164328
+INFO:root:Final Bankroll: 6626.454971835685
+INFO:root:Max Bankroll: 10139.36366498061
+INFO:root:Min Bankroll: 6596.536921664782
+INFO:root:Return on Investment: -33.73545028164328
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 44.0%, Bankroll $9832.37
+INFO:root:Hand 200: Win Rate 42.0%, Bankroll $9817.47
+INFO:root:Hand 300: Win Rate 42.3%, Bankroll $9769.33
+INFO:root:Hand 400: Win Rate 42.0%, Bankroll $9892.72
+INFO:root:Hand 500: Win Rate 42.6%, Bankroll $9799.58
+INFO:root:Hand 600: Win Rate 43.3%, Bankroll $10011.15
+INFO:root:Hand 700: Win Rate 43.1%, Bankroll $10110.22
+INFO:root:Hand 800: Win Rate 43.6%, Bankroll $10113.96
+INFO:root:Hand 900: Win Rate 43.1%, Bankroll $10333.07
+INFO:root:Hand 1000: Win Rate 42.5%, Bankroll $10199.88
+INFO:root:Hand 1100: Win Rate 42.1%, Bankroll $9187.81
+INFO:root:Hand 1200: Win Rate 42.1%, Bankroll $9441.87
+INFO:root:Hand 1300: Win Rate 42.8%, Bankroll $9502.84
+INFO:root:Hand 1400: Win Rate 42.6%, Bankroll $8987.00
+INFO:root:Hand 1500: Win Rate 42.8%, Bankroll $9041.44
+INFO:root:Hand 1600: Win Rate 43.1%, Bankroll $9162.42
+INFO:root:Hand 1700: Win Rate 43.1%, Bankroll $9068.69
+INFO:root:Hand 1800: Win Rate 43.0%, Bankroll $8807.16
+INFO:root:Hand 1900: Win Rate 42.8%, Bankroll $8798.39
+INFO:root:Hand 2000: Win Rate 42.6%, Bankroll $8730.37
+INFO:root:Hand 2100: Win Rate 42.4%, Bankroll $8500.35
+INFO:root:Hand 2200: Win Rate 42.4%, Bankroll $8467.21
+INFO:root:Hand 2300: Win Rate 42.6%, Bankroll $8494.70
+INFO:root:Hand 2400: Win Rate 42.2%, Bankroll $8294.65
+INFO:root:Hand 2500: Win Rate 42.0%, Bankroll $8132.26
+INFO:root:Hand 2600: Win Rate 42.2%, Bankroll $8202.08
+INFO:root:Hand 2700: Win Rate 42.0%, Bankroll $8043.82
+INFO:root:Hand 2800: Win Rate 41.6%, Bankroll $7605.73
+INFO:root:Hand 2900: Win Rate 41.5%, Bankroll $7382.63
+INFO:root:Hand 3000: Win Rate 41.6%, Bankroll $7336.55
+INFO:root:Hand 3100: Win Rate 41.3%, Bankroll $7157.66
+INFO:root:Hand 3200: Win Rate 41.4%, Bankroll $7099.86
+INFO:root:Hand 3300: Win Rate 41.5%, Bankroll $7264.72
+INFO:root:Hand 3400: Win Rate 41.4%, Bankroll $7139.53
+INFO:root:Hand 3500: Win Rate 41.5%, Bankroll $7118.28
+INFO:root:Hand 3600: Win Rate 41.5%, Bankroll $6948.93
+INFO:root:Hand 3700: Win Rate 41.3%, Bankroll $6760.22
+INFO:root:Hand 3800: Win Rate 41.4%, Bankroll $7134.69
+INFO:root:Hand 3900: Win Rate 41.3%, Bankroll $6545.33
+INFO:root:Hand 4000: Win Rate 41.5%, Bankroll $6638.49
+INFO:root:Hand 4100: Win Rate 41.5%, Bankroll $6627.23
+INFO:root:Hand 4200: Win Rate 41.5%, Bankroll $6596.68
+INFO:root:Hand 4300: Win Rate 41.5%, Bankroll $6391.84
+INFO:root:Hand 4400: Win Rate 41.8%, Bankroll $6962.17
+INFO:root:Hand 4500: Win Rate 41.7%, Bankroll $6276.17
+INFO:root:Hand 4600: Win Rate 41.8%, Bankroll $6339.50
+INFO:root:Hand 4700: Win Rate 41.8%, Bankroll $6136.49
+INFO:root:Hand 4800: Win Rate 41.8%, Bankroll $6113.15
+INFO:root:Hand 4900: Win Rate 41.6%, Bankroll $5767.80
+INFO:root:Hand 5000: Win Rate 41.5%, Bankroll $5316.15
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.54
+INFO:root:Total Profit: -4683.84530940515
+INFO:root:Final Bankroll: 5316.15469059483
+INFO:root:Max Bankroll: 10562.792537343199
+INFO:root:Min Bankroll: 5313.926119166258
+INFO:root:Return on Investment: -46.8384530940515
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 47.0%, Bankroll $10289.15
+INFO:root:Hand 200: Win Rate 46.5%, Bankroll $10292.99
+INFO:root:Hand 300: Win Rate 45.0%, Bankroll $10155.17
+INFO:root:Hand 400: Win Rate 44.0%, Bankroll $9875.07
+INFO:root:Hand 500: Win Rate 44.2%, Bankroll $9809.98
+INFO:root:Hand 600: Win Rate 44.2%, Bankroll $10036.03
+INFO:root:Hand 700: Win Rate 42.6%, Bankroll $9531.00
+INFO:root:Hand 800: Win Rate 41.5%, Bankroll $9244.43
+INFO:root:Hand 900: Win Rate 40.8%, Bankroll $8865.53
+INFO:root:Hand 1000: Win Rate 40.9%, Bankroll $8804.11
+INFO:root:Hand 1100: Win Rate 40.5%, Bankroll $8759.88
+INFO:root:Hand 1200: Win Rate 40.8%, Bankroll $8720.60
+INFO:root:Hand 1300: Win Rate 40.6%, Bankroll $8397.59
+INFO:root:Hand 1400: Win Rate 41.1%, Bankroll $8659.34
+INFO:root:Hand 1500: Win Rate 40.7%, Bankroll $8549.83
+INFO:root:Hand 1600: Win Rate 41.2%, Bankroll $8878.56
+INFO:root:Hand 1700: Win Rate 41.1%, Bankroll $8817.24
+INFO:root:Hand 1800: Win Rate 41.1%, Bankroll $9162.72
+INFO:root:Hand 1900: Win Rate 41.4%, Bankroll $9258.17
+INFO:root:Hand 2000: Win Rate 41.5%, Bankroll $8995.42
+INFO:root:Hand 2100: Win Rate 41.8%, Bankroll $8909.52
+INFO:root:Hand 2200: Win Rate 41.7%, Bankroll $8775.61
+INFO:root:Hand 2300: Win Rate 41.4%, Bankroll $8365.42
+INFO:root:Hand 2400: Win Rate 41.4%, Bankroll $8108.38
+INFO:root:Hand 2500: Win Rate 41.5%, Bankroll $8334.02
+INFO:root:Hand 2600: Win Rate 41.4%, Bankroll $8335.21
+INFO:root:Hand 2700: Win Rate 41.4%, Bankroll $8300.81
+INFO:root:Hand 2800: Win Rate 41.3%, Bankroll $8008.35
+INFO:root:Hand 2900: Win Rate 41.4%, Bankroll $7938.33
+INFO:root:Hand 3000: Win Rate 41.6%, Bankroll $8018.25
+INFO:root:Hand 3100: Win Rate 41.5%, Bankroll $7445.52
+INFO:root:Hand 3200: Win Rate 41.5%, Bankroll $7591.98
+INFO:root:Hand 3300: Win Rate 41.5%, Bankroll $7593.47
+INFO:root:Hand 3400: Win Rate 41.4%, Bankroll $7362.52
+INFO:root:Hand 3500: Win Rate 41.4%, Bankroll $7269.00
+INFO:root:Hand 3600: Win Rate 41.2%, Bankroll $7097.25
+INFO:root:Hand 3700: Win Rate 41.2%, Bankroll $7180.23
+INFO:root:Hand 3800: Win Rate 41.2%, Bankroll $7094.37
+INFO:root:Hand 3900: Win Rate 41.3%, Bankroll $7075.95
+INFO:root:Hand 4000: Win Rate 41.3%, Bankroll $7030.81
+INFO:root:Hand 4100: Win Rate 41.4%, Bankroll $6974.68
+INFO:root:Hand 4200: Win Rate 41.4%, Bankroll $6859.88
+INFO:root:Hand 4300: Win Rate 41.4%, Bankroll $6898.09
+INFO:root:Hand 4400: Win Rate 41.5%, Bankroll $6829.43
+INFO:root:Hand 4500: Win Rate 41.4%, Bankroll $6759.47
+INFO:root:Hand 4600: Win Rate 41.4%, Bankroll $6813.33
+INFO:root:Hand 4700: Win Rate 41.5%, Bankroll $6962.62
+INFO:root:Hand 4800: Win Rate 41.5%, Bankroll $6768.08
+INFO:root:Hand 4900: Win Rate 41.6%, Bankroll $7000.43
+INFO:root:Hand 5000: Win Rate 41.8%, Bankroll $7243.64
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.78
+INFO:root:Total Profit: -2756.3572674757525
+INFO:root:Final Bankroll: 7243.6427325242275
+INFO:root:Max Bankroll: 10347.762666401015
+INFO:root:Min Bankroll: 6577.787350037081
+INFO:root:Return on Investment: -27.563572674757523
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 35.0%, Bankroll $9719.02
+INFO:root:Hand 200: Win Rate 40.0%, Bankroll $9768.34
+INFO:root:Hand 300: Win Rate 39.7%, Bankroll $9226.73
+INFO:root:Hand 400: Win Rate 40.2%, Bankroll $9195.84
+INFO:root:Hand 500: Win Rate 39.4%, Bankroll $8801.13
+INFO:root:Hand 600: Win Rate 39.0%, Bankroll $8428.06
+INFO:root:Hand 700: Win Rate 38.4%, Bankroll $7925.78
+INFO:root:Hand 800: Win Rate 39.1%, Bankroll $7868.11
+INFO:root:Hand 900: Win Rate 39.2%, Bankroll $7762.75
+INFO:root:Hand 1000: Win Rate 39.6%, Bankroll $7765.84
+INFO:root:Hand 1100: Win Rate 39.5%, Bankroll $7496.29
+INFO:root:Hand 1200: Win Rate 40.1%, Bankroll $8027.47
+INFO:root:Hand 1300: Win Rate 40.5%, Bankroll $8014.65
+INFO:root:Hand 1400: Win Rate 40.9%, Bankroll $8106.12
+INFO:root:Hand 1500: Win Rate 41.3%, Bankroll $8235.60
+INFO:root:Hand 1600: Win Rate 40.9%, Bankroll $7961.34
+INFO:root:Hand 1700: Win Rate 41.0%, Bankroll $7946.58
+INFO:root:Hand 1800: Win Rate 40.8%, Bankroll $7703.56
+INFO:root:Hand 1900: Win Rate 40.4%, Bankroll $7192.39
+INFO:root:Hand 2000: Win Rate 40.7%, Bankroll $7013.64
+INFO:root:Hand 2100: Win Rate 40.7%, Bankroll $6670.16
+INFO:root:Hand 2200: Win Rate 40.2%, Bankroll $5982.57
+INFO:root:Hand 2300: Win Rate 39.7%, Bankroll $5585.30
+INFO:root:Hand 2400: Win Rate 39.7%, Bankroll $5667.32
+INFO:root:Hand 2500: Win Rate 39.8%, Bankroll $5500.78
+INFO:root:Hand 2600: Win Rate 39.8%, Bankroll $5270.73
+INFO:root:Hand 2700: Win Rate 39.7%, Bankroll $5211.64
+INFO:root:Hand 2800: Win Rate 39.5%, Bankroll $4800.77
+INFO:root:Hand 2900: Win Rate 39.7%, Bankroll $4563.32
+INFO:root:Hand 3000: Win Rate 40.1%, Bankroll $4765.46
+INFO:root:Hand 3100: Win Rate 40.2%, Bankroll $4857.12
+INFO:root:Hand 3200: Win Rate 40.4%, Bankroll $4924.64
+INFO:root:Hand 3300: Win Rate 40.4%, Bankroll $4818.27
+INFO:root:Hand 3400: Win Rate 40.7%, Bankroll $4889.69
+INFO:root:Hand 3500: Win Rate 40.7%, Bankroll $4820.05
+INFO:root:Hand 3600: Win Rate 40.6%, Bankroll $4412.95
+INFO:root:Hand 3700: Win Rate 40.7%, Bankroll $4539.02
+INFO:root:Hand 3800: Win Rate 40.8%, Bankroll $4368.24
+INFO:root:Hand 3900: Win Rate 40.8%, Bankroll $4300.88
+INFO:root:Hand 4000: Win Rate 40.8%, Bankroll $4170.33
+INFO:root:Hand 4100: Win Rate 40.8%, Bankroll $4066.59
+INFO:root:Hand 4200: Win Rate 40.9%, Bankroll $4071.44
+INFO:root:Hand 4300: Win Rate 40.9%, Bankroll $3928.51
+INFO:root:Hand 4400: Win Rate 40.9%, Bankroll $4320.86
+INFO:root:Hand 4500: Win Rate 41.0%, Bankroll $4407.22
+INFO:root:Hand 4600: Win Rate 41.2%, Bankroll $4310.69
+INFO:root:Hand 4700: Win Rate 41.3%, Bankroll $4463.60
+INFO:root:Hand 4800: Win Rate 41.2%, Bankroll $4143.69
+INFO:root:Hand 4900: Win Rate 41.2%, Bankroll $4034.94
+INFO:root:Hand 5000: Win Rate 41.2%, Bankroll $3939.13
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.22
+INFO:root:Total Profit: -6060.868814355283
+INFO:root:Final Bankroll: 3939.1311856447146
+INFO:root:Max Bankroll: 10027.164627349095
+INFO:root:Min Bankroll: 3787.7330619621357
+INFO:root:Return on Investment: -60.608688143552826
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 41.0%, Bankroll $9721.71
+INFO:root:Hand 200: Win Rate 41.5%, Bankroll $9516.19
+INFO:root:Hand 300: Win Rate 41.0%, Bankroll $9455.89
+INFO:root:Hand 400: Win Rate 40.2%, Bankroll $9369.86
+INFO:root:Hand 500: Win Rate 41.0%, Bankroll $9271.31
+INFO:root:Hand 600: Win Rate 42.2%, Bankroll $9878.50
+INFO:root:Hand 700: Win Rate 42.6%, Bankroll $10044.37
+INFO:root:Hand 800: Win Rate 41.8%, Bankroll $9643.66
+INFO:root:Hand 900: Win Rate 41.8%, Bankroll $9379.38
+INFO:root:Hand 1000: Win Rate 43.2%, Bankroll $9718.28
+INFO:root:Hand 1100: Win Rate 43.2%, Bankroll $9702.28
+INFO:root:Hand 1200: Win Rate 43.2%, Bankroll $9922.70
+INFO:root:Hand 1300: Win Rate 42.4%, Bankroll $9816.03
+INFO:root:Hand 1400: Win Rate 42.6%, Bankroll $9560.08
+INFO:root:Hand 1500: Win Rate 42.7%, Bankroll $9702.38
+INFO:root:Hand 1600: Win Rate 42.8%, Bankroll $9615.87
+INFO:root:Hand 1700: Win Rate 42.5%, Bankroll $9010.91
+INFO:root:Hand 1800: Win Rate 42.6%, Bankroll $9203.19
+INFO:root:Hand 1900: Win Rate 42.3%, Bankroll $9072.14
+INFO:root:Hand 2000: Win Rate 42.4%, Bankroll $9138.82
+INFO:root:Hand 2100: Win Rate 42.3%, Bankroll $9059.71
+INFO:root:Hand 2200: Win Rate 42.4%, Bankroll $9110.94
+INFO:root:Hand 2300: Win Rate 42.2%, Bankroll $9067.19
+INFO:root:Hand 2400: Win Rate 42.2%, Bankroll $9064.38
+INFO:root:Hand 2500: Win Rate 42.2%, Bankroll $8839.61
+INFO:root:Hand 2600: Win Rate 42.3%, Bankroll $8950.20
+INFO:root:Hand 2700: Win Rate 42.1%, Bankroll $8890.11
+INFO:root:Hand 2800: Win Rate 42.2%, Bankroll $8872.08
+INFO:root:Hand 2900: Win Rate 42.4%, Bankroll $9093.00
+INFO:root:Hand 3000: Win Rate 42.4%, Bankroll $9128.05
+INFO:root:Hand 3100: Win Rate 42.2%, Bankroll $8942.40
+INFO:root:Hand 3200: Win Rate 42.2%, Bankroll $8985.92
+INFO:root:Hand 3300: Win Rate 42.2%, Bankroll $9181.92
+INFO:root:Hand 3400: Win Rate 42.1%, Bankroll $9053.11
+INFO:root:Hand 3500: Win Rate 42.0%, Bankroll $9079.21
+INFO:root:Hand 3600: Win Rate 41.8%, Bankroll $8488.18
+INFO:root:Hand 3700: Win Rate 41.8%, Bankroll $8243.13
+INFO:root:Hand 3800: Win Rate 41.7%, Bankroll $7896.81
+INFO:root:Hand 3900: Win Rate 41.7%, Bankroll $7987.80
+INFO:root:Hand 4000: Win Rate 41.8%, Bankroll $7980.78
+INFO:root:Hand 4100: Win Rate 41.8%, Bankroll $7876.03
+INFO:root:Hand 4200: Win Rate 41.9%, Bankroll $7929.37
+INFO:root:Hand 4300: Win Rate 41.8%, Bankroll $7836.95
+INFO:root:Hand 4400: Win Rate 41.8%, Bankroll $7753.43
+INFO:root:Hand 4500: Win Rate 41.7%, Bankroll $7699.14
+INFO:root:Hand 4600: Win Rate 41.7%, Bankroll $7697.74
+INFO:root:Hand 4700: Win Rate 41.8%, Bankroll $7762.20
+INFO:root:Hand 4800: Win Rate 41.8%, Bankroll $7762.89
+INFO:root:Hand 4900: Win Rate 41.8%, Bankroll $7911.53
+INFO:root:Hand 5000: Win Rate 41.8%, Bankroll $7687.51
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.82
+INFO:root:Total Profit: -2312.4872213231806
+INFO:root:Final Bankroll: 7687.512778676847
+INFO:root:Max Bankroll: 10218.048800308788
+INFO:root:Min Bankroll: 7602.473966651021
+INFO:root:Return on Investment: -23.124872213231807
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 41.0%, Bankroll $9939.26
+INFO:root:Hand 200: Win Rate 43.5%, Bankroll $10214.58
+INFO:root:Hand 300: Win Rate 43.7%, Bankroll $10116.13
+INFO:root:Hand 400: Win Rate 42.0%, Bankroll $9925.15
+INFO:root:Hand 500: Win Rate 40.4%, Bankroll $9799.67
+INFO:root:Hand 600: Win Rate 39.7%, Bankroll $9547.64
+INFO:root:Hand 700: Win Rate 38.4%, Bankroll $9328.49
+INFO:root:Hand 800: Win Rate 38.8%, Bankroll $9285.55
+INFO:root:Hand 900: Win Rate 38.6%, Bankroll $8953.22
+INFO:root:Hand 1000: Win Rate 39.8%, Bankroll $9147.72
+INFO:root:Hand 1100: Win Rate 38.6%, Bankroll $8643.47
+INFO:root:Hand 1200: Win Rate 39.0%, Bankroll $8665.69
+INFO:root:Hand 1300: Win Rate 39.0%, Bankroll $8709.56
+INFO:root:Hand 1400: Win Rate 38.6%, Bankroll $8371.76
+INFO:root:Hand 1500: Win Rate 38.8%, Bankroll $8308.33
+INFO:root:Hand 1600: Win Rate 38.9%, Bankroll $7799.77
+INFO:root:Hand 1700: Win Rate 39.0%, Bankroll $7598.15
+INFO:root:Hand 1800: Win Rate 39.0%, Bankroll $7382.08
+INFO:root:Hand 1900: Win Rate 38.6%, Bankroll $7122.17
+INFO:root:Hand 2000: Win Rate 38.9%, Bankroll $7238.02
+INFO:root:Hand 2100: Win Rate 39.4%, Bankroll $7502.93
+INFO:root:Hand 2200: Win Rate 39.4%, Bankroll $7568.31
+INFO:root:Hand 2300: Win Rate 39.7%, Bankroll $7568.94
+INFO:root:Hand 2400: Win Rate 39.5%, Bankroll $7460.87
+INFO:root:Hand 2500: Win Rate 39.5%, Bankroll $7287.70
+INFO:root:Hand 2600: Win Rate 39.4%, Bankroll $7055.55
+INFO:root:Hand 2700: Win Rate 39.6%, Bankroll $7152.58
+INFO:root:Hand 2800: Win Rate 39.6%, Bankroll $7145.52
+INFO:root:Hand 2900: Win Rate 39.7%, Bankroll $7061.40
+INFO:root:Hand 3000: Win Rate 39.6%, Bankroll $7035.06
+INFO:root:Hand 3100: Win Rate 39.5%, Bankroll $6428.56
+INFO:root:Hand 3200: Win Rate 39.5%, Bankroll $6032.66
+INFO:root:Hand 3300: Win Rate 39.4%, Bankroll $5475.44
+INFO:root:Hand 3400: Win Rate 39.5%, Bankroll $5390.60
+INFO:root:Hand 3500: Win Rate 39.7%, Bankroll $5462.32
+INFO:root:Hand 3600: Win Rate 39.7%, Bankroll $5488.21
+INFO:root:Hand 3700: Win Rate 39.6%, Bankroll $5372.04
+INFO:root:Hand 3800: Win Rate 39.7%, Bankroll $5237.10
+INFO:root:Hand 3900: Win Rate 39.6%, Bankroll $4914.31
+INFO:root:Hand 4000: Win Rate 39.7%, Bankroll $4931.57
+INFO:root:Hand 4100: Win Rate 39.8%, Bankroll $4880.33
+INFO:root:Hand 4200: Win Rate 39.8%, Bankroll $4833.57
+INFO:root:Hand 4300: Win Rate 39.7%, Bankroll $4621.81
+INFO:root:Hand 4400: Win Rate 39.7%, Bankroll $4420.39
+INFO:root:Hand 4500: Win Rate 39.6%, Bankroll $4275.79
+INFO:root:Hand 4600: Win Rate 39.6%, Bankroll $4208.48
+INFO:root:Hand 4700: Win Rate 39.7%, Bankroll $4234.70
+INFO:root:Hand 4800: Win Rate 39.5%, Bankroll $4030.18
+INFO:root:Hand 4900: Win Rate 39.7%, Bankroll $4032.51
+INFO:root:Hand 5000: Win Rate 39.7%, Bankroll $4056.35
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 39.739999999999995
+INFO:root:Total Profit: -5943.654929663671
+INFO:root:Final Bankroll: 4056.345070336322
+INFO:root:Max Bankroll: 10387.015430622381
+INFO:root:Min Bankroll: 3978.206629178469
+INFO:root:Return on Investment: -59.43654929663671
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 39.0%, Bankroll $9832.33
+INFO:root:Hand 200: Win Rate 40.0%, Bankroll $9824.48
+INFO:root:Hand 300: Win Rate 39.0%, Bankroll $9563.65
+INFO:root:Hand 400: Win Rate 40.8%, Bankroll $9314.95
+INFO:root:Hand 500: Win Rate 41.6%, Bankroll $9633.91
+INFO:root:Hand 600: Win Rate 39.7%, Bankroll $9382.56
+INFO:root:Hand 700: Win Rate 39.6%, Bankroll $9327.64
+INFO:root:Hand 800: Win Rate 39.8%, Bankroll $9119.69
+INFO:root:Hand 900: Win Rate 40.0%, Bankroll $9275.88
+INFO:root:Hand 1000: Win Rate 40.3%, Bankroll $9191.80
+INFO:root:Hand 1100: Win Rate 40.0%, Bankroll $8991.72
+INFO:root:Hand 1200: Win Rate 40.0%, Bankroll $8927.13
+INFO:root:Hand 1300: Win Rate 40.2%, Bankroll $9048.91
+INFO:root:Hand 1400: Win Rate 40.6%, Bankroll $9132.76
+INFO:root:Hand 1500: Win Rate 40.2%, Bankroll $8841.36
+INFO:root:Hand 1600: Win Rate 40.4%, Bankroll $9009.11
+INFO:root:Hand 1700: Win Rate 40.2%, Bankroll $8683.88
+INFO:root:Hand 1800: Win Rate 40.6%, Bankroll $8854.80
+INFO:root:Hand 1900: Win Rate 41.2%, Bankroll $9195.36
+INFO:root:Hand 2000: Win Rate 41.4%, Bankroll $9267.80
+INFO:root:Hand 2100: Win Rate 41.1%, Bankroll $8953.74
+INFO:root:Hand 2200: Win Rate 41.0%, Bankroll $8665.64
+INFO:root:Hand 2300: Win Rate 41.0%, Bankroll $8798.09
+INFO:root:Hand 2400: Win Rate 40.8%, Bankroll $8757.58
+INFO:root:Hand 2500: Win Rate 40.7%, Bankroll $8558.84
+INFO:root:Hand 2600: Win Rate 40.9%, Bankroll $8572.06
+INFO:root:Hand 2700: Win Rate 41.0%, Bankroll $8572.47
+INFO:root:Hand 2800: Win Rate 41.1%, Bankroll $8597.24
+INFO:root:Hand 2900: Win Rate 41.0%, Bankroll $8365.54
+INFO:root:Hand 3000: Win Rate 41.0%, Bankroll $8050.68
+INFO:root:Hand 3100: Win Rate 41.0%, Bankroll $7842.01
+INFO:root:Hand 3200: Win Rate 41.0%, Bankroll $7824.11
+INFO:root:Hand 3300: Win Rate 41.3%, Bankroll $8415.81
+INFO:root:Hand 3400: Win Rate 41.4%, Bankroll $8447.25
+INFO:root:Hand 3500: Win Rate 41.3%, Bankroll $8265.90
+INFO:root:Hand 3600: Win Rate 41.4%, Bankroll $8145.40
+INFO:root:Hand 3700: Win Rate 41.4%, Bankroll $7850.75
+INFO:root:Hand 3800: Win Rate 41.4%, Bankroll $7969.86
+INFO:root:Hand 3900: Win Rate 41.4%, Bankroll $7795.09
+INFO:root:Hand 4000: Win Rate 41.4%, Bankroll $7884.10
+INFO:root:Hand 4100: Win Rate 41.5%, Bankroll $7921.05
+INFO:root:Hand 4200: Win Rate 41.6%, Bankroll $7948.75
+INFO:root:Hand 4300: Win Rate 41.6%, Bankroll $7888.23
+INFO:root:Hand 4400: Win Rate 41.8%, Bankroll $8027.42
+INFO:root:Hand 4500: Win Rate 41.7%, Bankroll $7900.06
+INFO:root:Hand 4600: Win Rate 41.5%, Bankroll $7346.98
+INFO:root:Hand 4700: Win Rate 41.4%, Bankroll $7174.15
+INFO:root:Hand 4800: Win Rate 41.3%, Bankroll $7247.98
+INFO:root:Hand 4900: Win Rate 41.2%, Bankroll $6977.40
+INFO:root:Hand 5000: Win Rate 41.3%, Bankroll $6792.36
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.260000000000005
+INFO:root:Total Profit: -3207.6412446308627
+INFO:root:Final Bankroll: 6792.3587553691395
+INFO:root:Max Bankroll: 10047.24455305639
+INFO:root:Min Bankroll: 6756.67974302346
+INFO:root:Return on Investment: -32.07641244630863
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 33.0%, Bankroll $9423.87
+INFO:root:Hand 200: Win Rate 39.5%, Bankroll $9312.69
+INFO:root:Hand 300: Win Rate 41.3%, Bankroll $9870.89
+INFO:root:Hand 400: Win Rate 39.5%, Bankroll $9675.89
+INFO:root:Hand 500: Win Rate 41.6%, Bankroll $10228.29
+INFO:root:Hand 600: Win Rate 41.8%, Bankroll $9666.14
+INFO:root:Hand 700: Win Rate 42.1%, Bankroll $9583.70
+INFO:root:Hand 800: Win Rate 41.9%, Bankroll $9675.11
+INFO:root:Hand 900: Win Rate 41.9%, Bankroll $8959.13
+INFO:root:Hand 1000: Win Rate 42.4%, Bankroll $9384.93
+INFO:root:Hand 1100: Win Rate 41.5%, Bankroll $9098.07
+INFO:root:Hand 1200: Win Rate 41.1%, Bankroll $8936.70
+INFO:root:Hand 1300: Win Rate 40.6%, Bankroll $7279.67
+INFO:root:Hand 1400: Win Rate 40.4%, Bankroll $7489.04
+INFO:root:Hand 1500: Win Rate 40.6%, Bankroll $7530.51
+INFO:root:Hand 1600: Win Rate 40.6%, Bankroll $7884.11
+INFO:root:Hand 1700: Win Rate 40.6%, Bankroll $7758.77
+INFO:root:Hand 1800: Win Rate 40.6%, Bankroll $7634.70
+INFO:root:Hand 1900: Win Rate 40.6%, Bankroll $7541.42
+INFO:root:Hand 2000: Win Rate 40.6%, Bankroll $7492.61
+INFO:root:Hand 2100: Win Rate 40.2%, Bankroll $6454.61
+INFO:root:Hand 2200: Win Rate 40.2%, Bankroll $6541.22
+INFO:root:Hand 2300: Win Rate 40.1%, Bankroll $6150.40
+INFO:root:Hand 2400: Win Rate 40.7%, Bankroll $6397.00
+INFO:root:Hand 2500: Win Rate 40.6%, Bankroll $6202.01
+INFO:root:Hand 2600: Win Rate 40.7%, Bankroll $5809.19
+INFO:root:Hand 2700: Win Rate 40.8%, Bankroll $5816.18
+INFO:root:Hand 2800: Win Rate 41.1%, Bankroll $5870.27
+INFO:root:Hand 2900: Win Rate 40.9%, Bankroll $5691.37
+INFO:root:Hand 3000: Win Rate 40.6%, Bankroll $5414.08
+INFO:root:Hand 3100: Win Rate 40.7%, Bankroll $5531.06
+INFO:root:Hand 3200: Win Rate 40.6%, Bankroll $5281.40
+INFO:root:Hand 3300: Win Rate 40.7%, Bankroll $5291.42
+INFO:root:Hand 3400: Win Rate 40.7%, Bankroll $4578.84
+INFO:root:Hand 3500: Win Rate 40.9%, Bankroll $4765.66
+INFO:root:Hand 3600: Win Rate 41.1%, Bankroll $4708.04
+INFO:root:Hand 3700: Win Rate 41.1%, Bankroll $4220.97
+INFO:root:Hand 3800: Win Rate 40.8%, Bankroll $3673.14
+INFO:root:Hand 3900: Win Rate 40.8%, Bankroll $3864.33
+INFO:root:Hand 4000: Win Rate 40.9%, Bankroll $3830.67
+INFO:root:Hand 4100: Win Rate 40.8%, Bankroll $3946.24
+INFO:root:Hand 4200: Win Rate 40.7%, Bankroll $3753.31
+INFO:root:Hand 4300: Win Rate 40.8%, Bankroll $3335.21
+INFO:root:Hand 4400: Win Rate 40.7%, Bankroll $3135.20
+INFO:root:Hand 4500: Win Rate 40.8%, Bankroll $3110.20
+INFO:root:Hand 4600: Win Rate 40.9%, Bankroll $3168.07
+INFO:root:Hand 4700: Win Rate 40.9%, Bankroll $3136.64
+INFO:root:Hand 4800: Win Rate 40.9%, Bankroll $2934.57
+INFO:root:Hand 4900: Win Rate 40.8%, Bankroll $2589.93
+INFO:root:Hand 5000: Win Rate 40.8%, Bankroll $2685.86
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 40.78
+INFO:root:Total Profit: -7314.138508251889
+INFO:root:Final Bankroll: 2685.8614917481127
+INFO:root:Max Bankroll: 10407.946432451108
+INFO:root:Min Bankroll: 2535.0751519002083
+INFO:root:Return on Investment: -73.1413850825189
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 37.0%, Bankroll $9396.26
+INFO:root:Hand 200: Win Rate 39.0%, Bankroll $9461.87
+INFO:root:Hand 300: Win Rate 41.0%, Bankroll $9930.36
+INFO:root:Hand 400: Win Rate 40.5%, Bankroll $9579.92
+INFO:root:Hand 500: Win Rate 40.6%, Bankroll $8913.77
+INFO:root:Hand 600: Win Rate 42.0%, Bankroll $8882.89
+INFO:root:Hand 700: Win Rate 41.0%, Bankroll $8755.32
+INFO:root:Hand 800: Win Rate 41.2%, Bankroll $9058.32
+INFO:root:Hand 900: Win Rate 40.3%, Bankroll $8685.34
+INFO:root:Hand 1000: Win Rate 40.2%, Bankroll $8316.17
+INFO:root:Hand 1100: Win Rate 40.0%, Bankroll $8235.04
+INFO:root:Hand 1200: Win Rate 39.9%, Bankroll $7902.30
+INFO:root:Hand 1300: Win Rate 39.8%, Bankroll $8057.88
+INFO:root:Hand 1400: Win Rate 39.9%, Bankroll $7632.29
+INFO:root:Hand 1500: Win Rate 40.3%, Bankroll $8349.74
+INFO:root:Hand 1600: Win Rate 40.1%, Bankroll $7165.42
+INFO:root:Hand 1700: Win Rate 40.0%, Bankroll $7143.14
+INFO:root:Hand 1800: Win Rate 40.4%, Bankroll $7187.84
+INFO:root:Hand 1900: Win Rate 40.3%, Bankroll $6622.40
+INFO:root:Hand 2000: Win Rate 40.0%, Bankroll $6248.30
+INFO:root:Hand 2100: Win Rate 40.0%, Bankroll $6308.29
+INFO:root:Hand 2200: Win Rate 39.9%, Bankroll $6294.08
+INFO:root:Hand 2300: Win Rate 40.3%, Bankroll $6404.88
+INFO:root:Hand 2400: Win Rate 39.9%, Bankroll $6162.68
+INFO:root:Hand 2500: Win Rate 40.1%, Bankroll $6322.38
+INFO:root:Hand 2600: Win Rate 39.8%, Bankroll $6144.58
+INFO:root:Hand 2700: Win Rate 40.2%, Bankroll $6287.54
+INFO:root:Hand 2800: Win Rate 40.3%, Bankroll $6576.85
+INFO:root:Hand 2900: Win Rate 40.3%, Bankroll $6512.77
+INFO:root:Hand 3000: Win Rate 40.3%, Bankroll $5827.99
+INFO:root:Hand 3100: Win Rate 40.3%, Bankroll $5347.94
+INFO:root:Hand 3200: Win Rate 40.4%, Bankroll $5156.86
+INFO:root:Hand 3300: Win Rate 40.3%, Bankroll $5099.74
+INFO:root:Hand 3400: Win Rate 40.6%, Bankroll $5629.41
+INFO:root:Hand 3500: Win Rate 40.7%, Bankroll $5191.76
+INFO:root:Hand 3600: Win Rate 40.5%, Bankroll $4642.28
+INFO:root:Hand 3700: Win Rate 40.5%, Bankroll $4356.09
+INFO:root:Hand 3800: Win Rate 40.5%, Bankroll $4152.36
+INFO:root:Hand 3900: Win Rate 40.5%, Bankroll $4156.73
+INFO:root:Hand 4000: Win Rate 40.5%, Bankroll $3904.56
+INFO:root:Hand 4100: Win Rate 40.6%, Bankroll $3903.24
+INFO:root:Hand 4200: Win Rate 40.5%, Bankroll $3781.23
+INFO:root:Hand 4300: Win Rate 40.7%, Bankroll $3957.62
+INFO:root:Hand 4400: Win Rate 40.6%, Bankroll $3964.55
+INFO:root:Hand 4500: Win Rate 40.7%, Bankroll $3961.97
+INFO:root:Hand 4600: Win Rate 40.7%, Bankroll $3271.23
+INFO:root:Hand 4700: Win Rate 40.8%, Bankroll $3267.73
+INFO:root:Hand 4800: Win Rate 40.9%, Bankroll $3335.24
+INFO:root:Hand 4900: Win Rate 41.0%, Bankroll $3382.16
+INFO:root:Hand 5000: Win Rate 40.9%, Bankroll $3367.14
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 40.94
+INFO:root:Total Profit: -6632.855805754556
+INFO:root:Final Bankroll: 3367.144194245447
+INFO:root:Max Bankroll: 10050.0
+INFO:root:Min Bankroll: 3139.203495260398
+INFO:root:Return on Investment: -66.32855805754556
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 45.0%, Bankroll $9967.87
+INFO:root:Hand 200: Win Rate 47.5%, Bankroll $11504.96
+INFO:root:Hand 300: Win Rate 45.3%, Bankroll $11467.92
+INFO:root:Hand 400: Win Rate 45.5%, Bankroll $11497.61
+INFO:root:Hand 500: Win Rate 46.0%, Bankroll $12561.55
+INFO:root:Hand 600: Win Rate 45.7%, Bankroll $12804.44
+INFO:root:Hand 700: Win Rate 45.4%, Bankroll $12705.25
+INFO:root:Hand 800: Win Rate 46.2%, Bankroll $12544.74
+INFO:root:Hand 900: Win Rate 45.3%, Bankroll $12400.31
+INFO:root:Hand 1000: Win Rate 45.2%, Bankroll $12507.78
+INFO:root:Hand 1100: Win Rate 44.4%, Bankroll $12352.51
+INFO:root:Hand 1200: Win Rate 43.9%, Bankroll $12276.78
+INFO:root:Hand 1300: Win Rate 44.2%, Bankroll $12625.17
+INFO:root:Hand 1400: Win Rate 43.8%, Bankroll $12162.75
+INFO:root:Hand 1500: Win Rate 43.5%, Bankroll $10900.05
+INFO:root:Hand 1600: Win Rate 43.2%, Bankroll $10985.29
+INFO:root:Hand 1700: Win Rate 43.2%, Bankroll $10965.68
+INFO:root:Hand 1800: Win Rate 43.1%, Bankroll $11002.10
+INFO:root:Hand 1900: Win Rate 42.9%, Bankroll $10560.71
+INFO:root:Hand 2000: Win Rate 43.0%, Bankroll $10003.45
+INFO:root:Hand 2100: Win Rate 42.9%, Bankroll $9545.94
+INFO:root:Hand 2200: Win Rate 42.6%, Bankroll $8415.78
+INFO:root:Hand 2300: Win Rate 42.3%, Bankroll $7590.39
+INFO:root:Hand 2400: Win Rate 41.9%, Bankroll $7269.50
+INFO:root:Hand 2500: Win Rate 41.5%, Bankroll $6192.58
+INFO:root:Hand 2600: Win Rate 41.4%, Bankroll $6085.01
+INFO:root:Hand 2700: Win Rate 41.5%, Bankroll $6292.54
+INFO:root:Hand 2800: Win Rate 41.6%, Bankroll $6207.29
+INFO:root:Hand 2900: Win Rate 41.4%, Bankroll $5949.00
+INFO:root:Hand 3000: Win Rate 41.3%, Bankroll $5813.15
+INFO:root:Hand 3100: Win Rate 41.5%, Bankroll $6093.53
+INFO:root:Hand 3200: Win Rate 41.3%, Bankroll $5742.82
+INFO:root:Hand 3300: Win Rate 41.2%, Bankroll $5020.42
+INFO:root:Hand 3400: Win Rate 41.1%, Bankroll $4832.96
+INFO:root:Hand 3500: Win Rate 41.2%, Bankroll $4910.36
+INFO:root:Hand 3600: Win Rate 41.2%, Bankroll $4675.04
+INFO:root:Hand 3700: Win Rate 41.3%, Bankroll $5021.16
+INFO:root:Hand 3800: Win Rate 41.4%, Bankroll $4839.67
+INFO:root:Hand 3900: Win Rate 41.4%, Bankroll $4537.72
+INFO:root:Hand 4000: Win Rate 41.3%, Bankroll $4628.83
+INFO:root:Hand 4100: Win Rate 41.5%, Bankroll $4691.00
+INFO:root:Hand 4200: Win Rate 41.6%, Bankroll $4735.56
+INFO:root:Hand 4300: Win Rate 41.5%, Bankroll $4421.41
+INFO:root:Hand 4400: Win Rate 41.4%, Bankroll $4332.19
+INFO:root:Hand 4500: Win Rate 41.3%, Bankroll $3816.69
+INFO:root:Hand 4600: Win Rate 41.6%, Bankroll $4255.70
+INFO:root:Hand 4700: Win Rate 41.6%, Bankroll $4172.96
+INFO:root:Hand 4800: Win Rate 41.7%, Bankroll $4048.32
+INFO:root:Hand 4900: Win Rate 41.7%, Bankroll $4043.16
+INFO:root:Hand 5000: Win Rate 41.7%, Bankroll $4030.97
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.699999999999996
+INFO:root:Total Profit: -5969.0306640326535
+INFO:root:Final Bankroll: 4030.96933596735
+INFO:root:Max Bankroll: 12927.498176205363
+INFO:root:Min Bankroll: 3695.5773710799017
+INFO:root:Return on Investment: -59.690306640326526
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 35.0%, Bankroll $10055.30
+INFO:root:Hand 200: Win Rate 40.0%, Bankroll $10445.63
+INFO:root:Hand 300: Win Rate 39.7%, Bankroll $10585.31
+INFO:root:Hand 400: Win Rate 39.8%, Bankroll $10664.94
+INFO:root:Hand 500: Win Rate 40.8%, Bankroll $10432.70
+INFO:root:Hand 600: Win Rate 42.3%, Bankroll $10525.29
+INFO:root:Hand 700: Win Rate 42.3%, Bankroll $10929.10
+INFO:root:Hand 800: Win Rate 41.8%, Bankroll $10100.10
+INFO:root:Hand 900: Win Rate 41.4%, Bankroll $10447.24
+INFO:root:Hand 1000: Win Rate 41.8%, Bankroll $10927.11
+INFO:root:Hand 1100: Win Rate 42.1%, Bankroll $11049.55
+INFO:root:Hand 1200: Win Rate 41.6%, Bankroll $10792.63
+INFO:root:Hand 1300: Win Rate 41.5%, Bankroll $10319.68
+INFO:root:Hand 1400: Win Rate 41.2%, Bankroll $10620.64
+INFO:root:Hand 1500: Win Rate 40.4%, Bankroll $9331.67
+INFO:root:Hand 1600: Win Rate 40.4%, Bankroll $9406.85
+INFO:root:Hand 1700: Win Rate 39.8%, Bankroll $9193.21
+INFO:root:Hand 1800: Win Rate 40.1%, Bankroll $9202.69
+INFO:root:Hand 1900: Win Rate 40.3%, Bankroll $8980.17
+INFO:root:Hand 2000: Win Rate 40.4%, Bankroll $8205.74
+INFO:root:Hand 2100: Win Rate 40.1%, Bankroll $7966.75
+INFO:root:Hand 2200: Win Rate 40.2%, Bankroll $7937.68
+INFO:root:Hand 2300: Win Rate 40.4%, Bankroll $8358.63
+INFO:root:Hand 2400: Win Rate 40.5%, Bankroll $7903.89
+INFO:root:Hand 2500: Win Rate 40.4%, Bankroll $7619.40
+INFO:root:Hand 2600: Win Rate 41.0%, Bankroll $8329.49
+INFO:root:Hand 2700: Win Rate 41.0%, Bankroll $8438.49
+INFO:root:Hand 2800: Win Rate 41.2%, Bankroll $8510.64
+INFO:root:Hand 2900: Win Rate 41.2%, Bankroll $8967.92
+INFO:root:Hand 3000: Win Rate 41.2%, Bankroll $8677.53
+INFO:root:Hand 3100: Win Rate 41.3%, Bankroll $8885.38
+INFO:root:Hand 3200: Win Rate 41.1%, Bankroll $8548.96
+INFO:root:Hand 3300: Win Rate 41.1%, Bankroll $8233.51
+INFO:root:Hand 3400: Win Rate 41.3%, Bankroll $8798.21
+INFO:root:Hand 3500: Win Rate 41.5%, Bankroll $9257.05
+INFO:root:Hand 3600: Win Rate 41.6%, Bankroll $9256.92
+INFO:root:Hand 3700: Win Rate 41.5%, Bankroll $9195.83
+INFO:root:Hand 3800: Win Rate 41.4%, Bankroll $9464.84
+INFO:root:Hand 3900: Win Rate 41.5%, Bankroll $9589.70
+INFO:root:Hand 4000: Win Rate 41.6%, Bankroll $9606.24
+INFO:root:Hand 4100: Win Rate 41.5%, Bankroll $9389.06
+INFO:root:Hand 4200: Win Rate 41.3%, Bankroll $8881.93
+INFO:root:Hand 4300: Win Rate 41.3%, Bankroll $9803.47
+INFO:root:Hand 4400: Win Rate 41.4%, Bankroll $9416.02
+INFO:root:Hand 4500: Win Rate 41.4%, Bankroll $9407.30
+INFO:root:Hand 4600: Win Rate 41.3%, Bankroll $8804.61
+INFO:root:Hand 4700: Win Rate 41.2%, Bankroll $8748.92
+INFO:root:Hand 4800: Win Rate 41.3%, Bankroll $8907.08
+INFO:root:Hand 4900: Win Rate 41.4%, Bankroll $10181.54
+INFO:root:Hand 5000: Win Rate 41.2%, Bankroll $9504.43
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.24
+INFO:root:Total Profit: -495.56852325811064
+INFO:root:Final Bankroll: 9504.431476741905
+INFO:root:Max Bankroll: 11274.463798288161
+INFO:root:Min Bankroll: 7600.808850181889
+INFO:root:Return on Investment: -4.955685232581106
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 42.0%, Bankroll $10319.30
+INFO:root:Hand 200: Win Rate 40.0%, Bankroll $9500.94
+INFO:root:Hand 300: Win Rate 40.7%, Bankroll $9175.43
+INFO:root:Hand 400: Win Rate 41.2%, Bankroll $8850.72
+INFO:root:Hand 500: Win Rate 40.8%, Bankroll $9143.13
+INFO:root:Hand 600: Win Rate 39.5%, Bankroll $8795.39
+INFO:root:Hand 700: Win Rate 39.0%, Bankroll $8003.94
+INFO:root:Hand 800: Win Rate 40.5%, Bankroll $9241.50
+INFO:root:Hand 900: Win Rate 41.1%, Bankroll $9441.56
+INFO:root:Hand 1000: Win Rate 40.8%, Bankroll $10010.99
+INFO:root:Hand 1100: Win Rate 41.2%, Bankroll $10908.33
+INFO:root:Hand 1200: Win Rate 41.6%, Bankroll $10818.78
+INFO:root:Hand 1300: Win Rate 41.4%, Bankroll $10706.39
+INFO:root:Hand 1400: Win Rate 41.2%, Bankroll $11231.02
+INFO:root:Hand 1500: Win Rate 41.0%, Bankroll $10866.79
+INFO:root:Hand 1600: Win Rate 41.3%, Bankroll $11029.61
+INFO:root:Hand 1700: Win Rate 41.1%, Bankroll $11200.84
+INFO:root:Hand 1800: Win Rate 40.6%, Bankroll $10498.65
+INFO:root:Hand 1900: Win Rate 40.5%, Bankroll $10013.73
+INFO:root:Hand 2000: Win Rate 40.6%, Bankroll $9281.45
+INFO:root:Hand 2100: Win Rate 40.8%, Bankroll $9082.35
+INFO:root:Hand 2200: Win Rate 40.7%, Bankroll $9314.47
+INFO:root:Hand 2300: Win Rate 40.6%, Bankroll $9346.57
+INFO:root:Hand 2400: Win Rate 40.4%, Bankroll $8770.31
+INFO:root:Hand 2500: Win Rate 40.4%, Bankroll $8196.65
+INFO:root:Hand 2600: Win Rate 40.4%, Bankroll $8469.64
+INFO:root:Hand 2700: Win Rate 40.4%, Bankroll $8368.52
+INFO:root:Hand 2800: Win Rate 40.5%, Bankroll $8386.02
+INFO:root:Hand 2900: Win Rate 40.7%, Bankroll $8161.69
+INFO:root:Hand 3000: Win Rate 40.4%, Bankroll $7863.22
+INFO:root:Hand 3100: Win Rate 40.5%, Bankroll $7938.88
+INFO:root:Hand 3200: Win Rate 40.6%, Bankroll $7364.62
+INFO:root:Hand 3300: Win Rate 40.4%, Bankroll $6954.62
+INFO:root:Hand 3400: Win Rate 40.5%, Bankroll $7183.43
+INFO:root:Hand 3500: Win Rate 40.5%, Bankroll $8173.98
+INFO:root:Hand 3600: Win Rate 40.7%, Bankroll $8099.45
+INFO:root:Hand 3700: Win Rate 40.8%, Bankroll $8153.61
+INFO:root:Hand 3800: Win Rate 40.8%, Bankroll $7739.01
+INFO:root:Hand 3900: Win Rate 40.8%, Bankroll $7544.29
+INFO:root:Hand 4000: Win Rate 41.0%, Bankroll $8534.02
+INFO:root:Hand 4100: Win Rate 41.1%, Bankroll $8428.02
+INFO:root:Hand 4200: Win Rate 41.1%, Bankroll $7797.24
+INFO:root:Hand 4300: Win Rate 41.2%, Bankroll $7790.03
+INFO:root:Hand 4400: Win Rate 41.4%, Bankroll $7936.64
+INFO:root:Hand 4500: Win Rate 41.3%, Bankroll $7451.82
+INFO:root:Hand 4600: Win Rate 41.2%, Bankroll $6224.01
+INFO:root:Hand 4700: Win Rate 41.0%, Bankroll $6212.85
+INFO:root:Hand 4800: Win Rate 41.1%, Bankroll $6260.81
+INFO:root:Hand 4900: Win Rate 41.1%, Bankroll $5400.31
+INFO:root:Hand 5000: Win Rate 41.2%, Bankroll $5588.50
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.22
+INFO:root:Total Profit: -4411.503348490113
+INFO:root:Final Bankroll: 5588.496651509918
+INFO:root:Max Bankroll: 11688.4162352165
+INFO:root:Min Bankroll: 5242.160782843669
+INFO:root:Return on Investment: -44.11503348490113
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 37.0%, Bankroll $9337.63
+INFO:root:Hand 200: Win Rate 35.5%, Bankroll $8784.27
+INFO:root:Hand 300: Win Rate 36.0%, Bankroll $8740.95
+INFO:root:Hand 400: Win Rate 38.0%, Bankroll $8935.94
+INFO:root:Hand 500: Win Rate 39.4%, Bankroll $9055.15
+INFO:root:Hand 600: Win Rate 40.8%, Bankroll $9690.19
+INFO:root:Hand 700: Win Rate 41.0%, Bankroll $10621.37
+INFO:root:Hand 800: Win Rate 40.4%, Bankroll $11046.15
+INFO:root:Hand 900: Win Rate 40.9%, Bankroll $10988.71
+INFO:root:Hand 1000: Win Rate 41.0%, Bankroll $10317.03
+INFO:root:Hand 1100: Win Rate 40.6%, Bankroll $9782.22
+INFO:root:Hand 1200: Win Rate 40.4%, Bankroll $9308.36
+INFO:root:Hand 1300: Win Rate 40.5%, Bankroll $8914.57
+INFO:root:Hand 1400: Win Rate 40.8%, Bankroll $8491.10
+INFO:root:Hand 1500: Win Rate 40.4%, Bankroll $7765.26
+INFO:root:Hand 1600: Win Rate 40.3%, Bankroll $7658.18
+INFO:root:Hand 1700: Win Rate 40.8%, Bankroll $7767.52
+INFO:root:Hand 1800: Win Rate 40.4%, Bankroll $7438.69
+INFO:root:Hand 1900: Win Rate 40.3%, Bankroll $7287.78
+INFO:root:Hand 2000: Win Rate 40.5%, Bankroll $6979.04
+INFO:root:Hand 2100: Win Rate 40.4%, Bankroll $6974.37
+INFO:root:Hand 2200: Win Rate 40.8%, Bankroll $7788.32
+INFO:root:Hand 2300: Win Rate 41.3%, Bankroll $8152.29
+INFO:root:Hand 2400: Win Rate 41.0%, Bankroll $8026.34
+INFO:root:Hand 2500: Win Rate 41.0%, Bankroll $7516.25
+INFO:root:Hand 2600: Win Rate 41.0%, Bankroll $7126.98
+INFO:root:Hand 2700: Win Rate 40.7%, Bankroll $6709.48
+INFO:root:Hand 2800: Win Rate 40.9%, Bankroll $6777.17
+INFO:root:Hand 2900: Win Rate 41.2%, Bankroll $7118.12
+INFO:root:Hand 3000: Win Rate 41.1%, Bankroll $7061.54
+INFO:root:Hand 3100: Win Rate 41.4%, Bankroll $7922.10
+INFO:root:Hand 3200: Win Rate 41.3%, Bankroll $7075.59
+INFO:root:Hand 3300: Win Rate 41.3%, Bankroll $7136.65
+INFO:root:Hand 3400: Win Rate 41.5%, Bankroll $7138.16
+INFO:root:Hand 3500: Win Rate 41.4%, Bankroll $7137.17
+INFO:root:Hand 3600: Win Rate 41.5%, Bankroll $6991.33
+INFO:root:Hand 3700: Win Rate 41.6%, Bankroll $7120.74
+INFO:root:Hand 3800: Win Rate 41.4%, Bankroll $6941.96
+INFO:root:Hand 3900: Win Rate 41.6%, Bankroll $7013.58
+INFO:root:Hand 4000: Win Rate 41.8%, Bankroll $7292.51
+INFO:root:Hand 4100: Win Rate 41.9%, Bankroll $7534.38
+INFO:root:Hand 4200: Win Rate 42.0%, Bankroll $7615.75
+INFO:root:Hand 4300: Win Rate 42.0%, Bankroll $7783.11
+INFO:root:Hand 4400: Win Rate 41.8%, Bankroll $7700.95
+INFO:root:Hand 4500: Win Rate 41.7%, Bankroll $7550.57
+INFO:root:Hand 4600: Win Rate 41.4%, Bankroll $6645.68
+INFO:root:Hand 4700: Win Rate 41.6%, Bankroll $7118.00
+INFO:root:Hand 4800: Win Rate 41.7%, Bankroll $6962.96
+INFO:root:Hand 4900: Win Rate 41.7%, Bankroll $6747.95
+INFO:root:Hand 5000: Win Rate 41.8%, Bankroll $6840.71
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.760000000000005
+INFO:root:Total Profit: -3159.2895982807017
+INFO:root:Final Bankroll: 6840.710401719311
+INFO:root:Max Bankroll: 11179.086816459007
+INFO:root:Min Bankroll: 6564.884233866194
+INFO:root:Return on Investment: -31.59289598280702
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 46.0%, Bankroll $10199.73
+INFO:root:Hand 200: Win Rate 46.0%, Bankroll $10072.31
+INFO:root:Hand 300: Win Rate 45.3%, Bankroll $10181.30
+INFO:root:Hand 400: Win Rate 44.2%, Bankroll $10316.92
+INFO:root:Hand 500: Win Rate 43.8%, Bankroll $9926.67
+INFO:root:Hand 600: Win Rate 42.3%, Bankroll $9477.42
+INFO:root:Hand 700: Win Rate 43.1%, Bankroll $9304.98
+INFO:root:Hand 800: Win Rate 43.4%, Bankroll $9547.70
+INFO:root:Hand 900: Win Rate 43.0%, Bankroll $9757.50
+INFO:root:Hand 1000: Win Rate 42.4%, Bankroll $9693.15
+INFO:root:Hand 1100: Win Rate 41.8%, Bankroll $9219.40
+INFO:root:Hand 1200: Win Rate 41.3%, Bankroll $9064.96
+INFO:root:Hand 1300: Win Rate 41.3%, Bankroll $8960.82
+INFO:root:Hand 1400: Win Rate 41.7%, Bankroll $9274.68
+INFO:root:Hand 1500: Win Rate 42.4%, Bankroll $9781.87
+INFO:root:Hand 1600: Win Rate 42.4%, Bankroll $9726.76
+INFO:root:Hand 1700: Win Rate 42.6%, Bankroll $10427.40
+INFO:root:Hand 1800: Win Rate 42.7%, Bankroll $9282.72
+INFO:root:Hand 1900: Win Rate 42.4%, Bankroll $8976.76
+INFO:root:Hand 2000: Win Rate 42.4%, Bankroll $8755.33
+INFO:root:Hand 2100: Win Rate 42.9%, Bankroll $9362.37
+INFO:root:Hand 2200: Win Rate 42.9%, Bankroll $8722.02
+INFO:root:Hand 2300: Win Rate 43.2%, Bankroll $9941.21
+INFO:root:Hand 2400: Win Rate 42.9%, Bankroll $10518.71
+INFO:root:Hand 2500: Win Rate 42.8%, Bankroll $9168.14
+INFO:root:Hand 2600: Win Rate 42.8%, Bankroll $9002.62
+INFO:root:Hand 2700: Win Rate 42.9%, Bankroll $8993.33
+INFO:root:Hand 2800: Win Rate 42.8%, Bankroll $8974.77
+INFO:root:Hand 2900: Win Rate 42.8%, Bankroll $9022.18
+INFO:root:Hand 3000: Win Rate 42.9%, Bankroll $9288.71
+INFO:root:Hand 3100: Win Rate 43.2%, Bankroll $9624.61
+INFO:root:Hand 3200: Win Rate 43.2%, Bankroll $9392.19
+INFO:root:Hand 3300: Win Rate 43.0%, Bankroll $8944.46
+INFO:root:Hand 3400: Win Rate 42.9%, Bankroll $8863.11
+INFO:root:Hand 3500: Win Rate 42.9%, Bankroll $8631.16
+INFO:root:Hand 3600: Win Rate 42.8%, Bankroll $8573.24
+INFO:root:Hand 3700: Win Rate 42.8%, Bankroll $8599.73
+INFO:root:Hand 3800: Win Rate 42.6%, Bankroll $9226.20
+INFO:root:Hand 3900: Win Rate 42.5%, Bankroll $9109.96
+INFO:root:Hand 4000: Win Rate 42.6%, Bankroll $9632.57
+INFO:root:Hand 4100: Win Rate 42.6%, Bankroll $9341.52
+INFO:root:Hand 4200: Win Rate 42.5%, Bankroll $9438.57
+INFO:root:Hand 4300: Win Rate 42.6%, Bankroll $9397.43
+INFO:root:Hand 4400: Win Rate 42.7%, Bankroll $9436.32
+INFO:root:Hand 4500: Win Rate 42.6%, Bankroll $9271.16
+INFO:root:Hand 4600: Win Rate 42.7%, Bankroll $10104.60
+INFO:root:Hand 4700: Win Rate 42.8%, Bankroll $9317.65
+INFO:root:Hand 4800: Win Rate 42.6%, Bankroll $7299.82
+INFO:root:Hand 4900: Win Rate 42.6%, Bankroll $7434.49
+INFO:root:Hand 5000: Win Rate 42.5%, Bankroll $6883.36
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.5
+INFO:root:Total Profit: -3116.6386214653508
+INFO:root:Final Bankroll: 6883.361378534677
+INFO:root:Max Bankroll: 12016.358841594169
+INFO:root:Min Bankroll: 6876.483725452843
+INFO:root:Return on Investment: -31.166386214653507
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 44.0%, Bankroll $10264.78
+INFO:root:Hand 200: Win Rate 44.5%, Bankroll $10266.04
+INFO:root:Hand 300: Win Rate 43.3%, Bankroll $10188.44
+INFO:root:Hand 400: Win Rate 42.8%, Bankroll $9021.82
+INFO:root:Hand 500: Win Rate 42.8%, Bankroll $8196.34
+INFO:root:Hand 600: Win Rate 42.7%, Bankroll $8073.59
+INFO:root:Hand 700: Win Rate 42.9%, Bankroll $8468.71
+INFO:root:Hand 800: Win Rate 42.5%, Bankroll $8829.42
+INFO:root:Hand 900: Win Rate 43.1%, Bankroll $9168.03
+INFO:root:Hand 1000: Win Rate 43.1%, Bankroll $9858.34
+INFO:root:Hand 1100: Win Rate 43.0%, Bankroll $10256.65
+INFO:root:Hand 1200: Win Rate 42.5%, Bankroll $9968.80
+INFO:root:Hand 1300: Win Rate 42.3%, Bankroll $10125.86
+INFO:root:Hand 1400: Win Rate 42.9%, Bankroll $12043.73
+INFO:root:Hand 1500: Win Rate 42.9%, Bankroll $11689.03
+INFO:root:Hand 1600: Win Rate 42.9%, Bankroll $11596.82
+INFO:root:Hand 1700: Win Rate 43.4%, Bankroll $11780.46
+INFO:root:Hand 1800: Win Rate 43.1%, Bankroll $11344.72
+INFO:root:Hand 1900: Win Rate 42.9%, Bankroll $10948.82
+INFO:root:Hand 2000: Win Rate 42.9%, Bankroll $10440.30
+INFO:root:Hand 2100: Win Rate 42.8%, Bankroll $10390.30
+INFO:root:Hand 2200: Win Rate 42.7%, Bankroll $10745.03
+INFO:root:Hand 2300: Win Rate 42.8%, Bankroll $10581.81
+INFO:root:Hand 2400: Win Rate 42.8%, Bankroll $10661.57
+INFO:root:Hand 2500: Win Rate 42.4%, Bankroll $9765.26
+INFO:root:Hand 2600: Win Rate 42.2%, Bankroll $9273.02
+INFO:root:Hand 2700: Win Rate 42.3%, Bankroll $10065.60
+INFO:root:Hand 2800: Win Rate 42.2%, Bankroll $10173.72
+INFO:root:Hand 2900: Win Rate 42.2%, Bankroll $10390.43
+INFO:root:Hand 3000: Win Rate 42.1%, Bankroll $10767.23
+INFO:root:Hand 3100: Win Rate 42.1%, Bankroll $10098.53
+INFO:root:Hand 3200: Win Rate 42.2%, Bankroll $10382.00
+INFO:root:Hand 3300: Win Rate 42.2%, Bankroll $10345.65
+INFO:root:Hand 3400: Win Rate 42.3%, Bankroll $10382.60
+INFO:root:Hand 3500: Win Rate 42.3%, Bankroll $10865.06
+INFO:root:Hand 3600: Win Rate 42.2%, Bankroll $10801.87
+INFO:root:Hand 3700: Win Rate 42.1%, Bankroll $9829.55
+INFO:root:Hand 3800: Win Rate 42.2%, Bankroll $10397.96
+INFO:root:Hand 3900: Win Rate 42.2%, Bankroll $10316.49
+INFO:root:Hand 4000: Win Rate 42.1%, Bankroll $10299.39
+INFO:root:Hand 4100: Win Rate 42.2%, Bankroll $11054.55
+INFO:root:Hand 4200: Win Rate 42.1%, Bankroll $10986.77
+INFO:root:Hand 4300: Win Rate 42.1%, Bankroll $10996.51
+INFO:root:Hand 4400: Win Rate 42.1%, Bankroll $10431.26
+INFO:root:Hand 4500: Win Rate 42.2%, Bankroll $10625.64
+INFO:root:Hand 4600: Win Rate 42.2%, Bankroll $10575.57
+INFO:root:Hand 4700: Win Rate 42.2%, Bankroll $10609.80
+INFO:root:Hand 4800: Win Rate 42.1%, Bankroll $10592.76
+INFO:root:Hand 4900: Win Rate 42.0%, Bankroll $10097.15
+INFO:root:Hand 5000: Win Rate 42.0%, Bankroll $10352.22
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.02
+INFO:root:Total Profit: 352.21607581458784
+INFO:root:Final Bankroll: 10352.216075814555
+INFO:root:Max Bankroll: 12297.150615117114
+INFO:root:Min Bankroll: 7653.03886564499
+INFO:root:Return on Investment: 3.5221607581458785
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 44.0%, Bankroll $10022.06
+INFO:root:Hand 200: Win Rate 50.5%, Bankroll $10311.68
+INFO:root:Hand 300: Win Rate 43.3%, Bankroll $8469.16
+INFO:root:Hand 400: Win Rate 43.8%, Bankroll $8342.32
+INFO:root:Hand 500: Win Rate 43.0%, Bankroll $7998.36
+INFO:root:Hand 600: Win Rate 43.3%, Bankroll $8440.67
+INFO:root:Hand 700: Win Rate 42.4%, Bankroll $8373.75
+INFO:root:Hand 800: Win Rate 43.2%, Bankroll $8910.20
+INFO:root:Hand 900: Win Rate 43.4%, Bankroll $9826.78
+INFO:root:Hand 1000: Win Rate 42.5%, Bankroll $9849.43
+INFO:root:Hand 1100: Win Rate 42.6%, Bankroll $9813.14
+INFO:root:Hand 1200: Win Rate 42.8%, Bankroll $9614.09
+INFO:root:Hand 1300: Win Rate 43.2%, Bankroll $9846.10
+INFO:root:Hand 1400: Win Rate 43.2%, Bankroll $9971.33
+INFO:root:Hand 1500: Win Rate 43.1%, Bankroll $9336.32
+INFO:root:Hand 1600: Win Rate 42.7%, Bankroll $9613.71
+INFO:root:Hand 1700: Win Rate 42.9%, Bankroll $9728.89
+INFO:root:Hand 1800: Win Rate 42.9%, Bankroll $9203.05
+INFO:root:Hand 1900: Win Rate 43.2%, Bankroll $9251.26
+INFO:root:Hand 2000: Win Rate 43.1%, Bankroll $9598.32
+INFO:root:Hand 2100: Win Rate 43.0%, Bankroll $9088.05
+INFO:root:Hand 2200: Win Rate 43.4%, Bankroll $9651.38
+INFO:root:Hand 2300: Win Rate 43.3%, Bankroll $8926.43
+INFO:root:Hand 2400: Win Rate 43.5%, Bankroll $9238.14
+INFO:root:Hand 2500: Win Rate 43.8%, Bankroll $9501.94
+INFO:root:Hand 2600: Win Rate 44.1%, Bankroll $10067.00
+INFO:root:Hand 2700: Win Rate 44.4%, Bankroll $10981.89
+INFO:root:Hand 2800: Win Rate 44.2%, Bankroll $10911.23
+INFO:root:Hand 2900: Win Rate 44.2%, Bankroll $10774.52
+INFO:root:Hand 3000: Win Rate 44.1%, Bankroll $10874.93
+INFO:root:Hand 3100: Win Rate 44.1%, Bankroll $11941.36
+INFO:root:Hand 3200: Win Rate 44.1%, Bankroll $11668.27
+INFO:root:Hand 3300: Win Rate 44.0%, Bankroll $11581.70
+INFO:root:Hand 3400: Win Rate 44.0%, Bankroll $11526.58
+INFO:root:Hand 3500: Win Rate 43.8%, Bankroll $9743.29
+INFO:root:Hand 3600: Win Rate 43.8%, Bankroll $9740.13
+INFO:root:Hand 3700: Win Rate 43.5%, Bankroll $9088.57
+INFO:root:Hand 3800: Win Rate 43.4%, Bankroll $9171.80
+INFO:root:Hand 3900: Win Rate 43.6%, Bankroll $9287.72
+INFO:root:Hand 4000: Win Rate 43.5%, Bankroll $9220.96
+INFO:root:Hand 4100: Win Rate 43.3%, Bankroll $8910.65
+INFO:root:Hand 4200: Win Rate 43.1%, Bankroll $8554.33
+INFO:root:Hand 4300: Win Rate 43.2%, Bankroll $8253.24
+INFO:root:Hand 4400: Win Rate 43.3%, Bankroll $8625.56
+INFO:root:Hand 4500: Win Rate 43.4%, Bankroll $8648.68
+INFO:root:Hand 4600: Win Rate 43.3%, Bankroll $8598.00
+INFO:root:Hand 4700: Win Rate 43.1%, Bankroll $8050.46
+INFO:root:Hand 4800: Win Rate 43.1%, Bankroll $8304.20
+INFO:root:Hand 4900: Win Rate 43.0%, Bankroll $8033.95
+INFO:root:Hand 5000: Win Rate 42.9%, Bankroll $7947.59
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.86
+INFO:root:Total Profit: -2052.408227365755
+INFO:root:Final Bankroll: 7947.591772634248
+INFO:root:Max Bankroll: 12028.06739872684
+INFO:root:Min Bankroll: 7610.758289334005
+INFO:root:Return on Investment: -20.52408227365755
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 38.0%, Bankroll $9755.70
+INFO:root:Hand 200: Win Rate 39.5%, Bankroll $10103.11
+INFO:root:Hand 300: Win Rate 42.3%, Bankroll $9996.96
+INFO:root:Hand 400: Win Rate 40.2%, Bankroll $9427.81
+INFO:root:Hand 500: Win Rate 41.8%, Bankroll $9564.98
+INFO:root:Hand 600: Win Rate 44.0%, Bankroll $9838.55
+INFO:root:Hand 700: Win Rate 44.1%, Bankroll $10026.00
+INFO:root:Hand 800: Win Rate 43.6%, Bankroll $10207.21
+INFO:root:Hand 900: Win Rate 44.2%, Bankroll $10109.70
+INFO:root:Hand 1000: Win Rate 44.5%, Bankroll $10806.73
+INFO:root:Hand 1100: Win Rate 44.8%, Bankroll $10763.33
+INFO:root:Hand 1200: Win Rate 45.0%, Bankroll $11385.60
+INFO:root:Hand 1300: Win Rate 45.2%, Bankroll $11725.31
+INFO:root:Hand 1400: Win Rate 44.8%, Bankroll $11561.82
+INFO:root:Hand 1500: Win Rate 44.8%, Bankroll $11538.37
+INFO:root:Hand 1600: Win Rate 44.8%, Bankroll $10585.08
+INFO:root:Hand 1700: Win Rate 44.2%, Bankroll $10393.38
+INFO:root:Hand 1800: Win Rate 44.2%, Bankroll $10815.46
+INFO:root:Hand 1900: Win Rate 44.2%, Bankroll $11262.08
+INFO:root:Hand 2000: Win Rate 44.1%, Bankroll $11092.44
+INFO:root:Hand 2100: Win Rate 44.0%, Bankroll $10740.18
+INFO:root:Hand 2200: Win Rate 44.0%, Bankroll $10871.37
+INFO:root:Hand 2300: Win Rate 43.9%, Bankroll $11913.23
+INFO:root:Hand 2400: Win Rate 43.4%, Bankroll $11175.64
+INFO:root:Hand 2500: Win Rate 43.4%, Bankroll $10966.24
+INFO:root:Hand 2600: Win Rate 43.3%, Bankroll $10449.95
+INFO:root:Hand 2700: Win Rate 42.8%, Bankroll $9911.61
+INFO:root:Hand 2800: Win Rate 42.9%, Bankroll $9667.01
+INFO:root:Hand 2900: Win Rate 43.0%, Bankroll $9551.67
+INFO:root:Hand 3000: Win Rate 43.2%, Bankroll $10977.33
+INFO:root:Hand 3100: Win Rate 43.3%, Bankroll $11305.79
+INFO:root:Hand 3200: Win Rate 43.0%, Bankroll $11055.74
+INFO:root:Hand 3300: Win Rate 43.0%, Bankroll $11120.94
+INFO:root:Hand 3400: Win Rate 42.9%, Bankroll $12845.92
+INFO:root:Hand 3500: Win Rate 42.9%, Bankroll $13289.33
+INFO:root:Hand 3600: Win Rate 42.8%, Bankroll $13697.10
+INFO:root:Hand 3700: Win Rate 42.5%, Bankroll $13121.56
+INFO:root:Hand 3800: Win Rate 42.4%, Bankroll $12677.78
+INFO:root:Hand 3900: Win Rate 42.5%, Bankroll $12800.22
+INFO:root:Hand 4000: Win Rate 42.5%, Bankroll $12669.94
+INFO:root:Hand 4100: Win Rate 42.4%, Bankroll $12280.78
+INFO:root:Hand 4200: Win Rate 42.5%, Bankroll $13416.70
+INFO:root:Hand 4300: Win Rate 42.6%, Bankroll $13498.23
+INFO:root:Hand 4400: Win Rate 42.6%, Bankroll $13517.23
+INFO:root:Hand 4500: Win Rate 42.6%, Bankroll $13400.03
+INFO:root:Hand 4600: Win Rate 42.7%, Bankroll $12564.69
+INFO:root:Hand 4700: Win Rate 42.7%, Bankroll $12667.62
+INFO:root:Hand 4800: Win Rate 42.6%, Bankroll $12190.55
+INFO:root:Hand 4900: Win Rate 42.5%, Bankroll $11969.68
+INFO:root:Hand 5000: Win Rate 42.5%, Bankroll $11635.65
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.480000000000004
+INFO:root:Total Profit: 1635.6479345105067
+INFO:root:Final Bankroll: 11635.647934510504
+INFO:root:Max Bankroll: 13934.386591850833
+INFO:root:Min Bankroll: 9076.030231196453
+INFO:root:Return on Investment: 16.35647934510507
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 47.0%, Bankroll $9984.42
+INFO:root:Hand 200: Win Rate 46.5%, Bankroll $10300.23
+INFO:root:Hand 300: Win Rate 45.3%, Bankroll $10291.03
+INFO:root:Hand 400: Win Rate 44.2%, Bankroll $10029.16
+INFO:root:Hand 500: Win Rate 43.8%, Bankroll $9397.67
+INFO:root:Hand 600: Win Rate 42.8%, Bankroll $9510.34
+INFO:root:Hand 700: Win Rate 43.1%, Bankroll $9587.16
+INFO:root:Hand 800: Win Rate 43.0%, Bankroll $9600.78
+INFO:root:Hand 900: Win Rate 43.2%, Bankroll $9517.85
+INFO:root:Hand 1000: Win Rate 42.8%, Bankroll $8085.88
+INFO:root:Hand 1100: Win Rate 42.2%, Bankroll $8568.73
+INFO:root:Hand 1200: Win Rate 42.2%, Bankroll $8745.59
+INFO:root:Hand 1300: Win Rate 42.2%, Bankroll $8790.59
+INFO:root:Hand 1400: Win Rate 41.5%, Bankroll $8075.14
+INFO:root:Hand 1500: Win Rate 41.2%, Bankroll $6938.06
+INFO:root:Hand 1600: Win Rate 41.5%, Bankroll $7013.03
+INFO:root:Hand 1700: Win Rate 41.6%, Bankroll $7021.75
+INFO:root:Hand 1800: Win Rate 41.5%, Bankroll $6708.78
+INFO:root:Hand 1900: Win Rate 41.3%, Bankroll $6947.82
+INFO:root:Hand 2000: Win Rate 41.3%, Bankroll $6761.12
+INFO:root:Hand 2100: Win Rate 41.1%, Bankroll $5947.11
+INFO:root:Hand 2200: Win Rate 41.4%, Bankroll $5980.15
+INFO:root:Hand 2300: Win Rate 41.6%, Bankroll $6047.22
+INFO:root:Hand 2400: Win Rate 41.4%, Bankroll $5874.67
+INFO:root:Hand 2500: Win Rate 41.3%, Bankroll $5489.18
+INFO:root:Hand 2600: Win Rate 41.2%, Bankroll $5139.04
+INFO:root:Hand 2700: Win Rate 41.6%, Bankroll $5579.41
+INFO:root:Hand 2800: Win Rate 41.6%, Bankroll $5863.37
+INFO:root:Hand 2900: Win Rate 41.5%, Bankroll $5763.96
+INFO:root:Hand 3000: Win Rate 41.7%, Bankroll $6047.53
+INFO:root:Hand 3100: Win Rate 41.5%, Bankroll $5718.06
+INFO:root:Hand 3200: Win Rate 41.8%, Bankroll $5883.60
+INFO:root:Hand 3300: Win Rate 41.8%, Bankroll $5932.28
+INFO:root:Hand 3400: Win Rate 41.7%, Bankroll $5845.02
+INFO:root:Hand 3500: Win Rate 41.7%, Bankroll $5401.65
+INFO:root:Hand 3600: Win Rate 41.8%, Bankroll $5146.31
+INFO:root:Hand 3700: Win Rate 41.7%, Bankroll $5274.05
+INFO:root:Hand 3800: Win Rate 41.9%, Bankroll $5897.47
+INFO:root:Hand 3900: Win Rate 42.0%, Bankroll $5880.05
+INFO:root:Hand 4000: Win Rate 41.9%, Bankroll $5723.47
+INFO:root:Hand 4100: Win Rate 41.8%, Bankroll $5562.74
+INFO:root:Hand 4200: Win Rate 41.7%, Bankroll $5411.63
+INFO:root:Hand 4300: Win Rate 41.6%, Bankroll $5092.02
+INFO:root:Hand 4400: Win Rate 41.7%, Bankroll $5151.66
+INFO:root:Hand 4500: Win Rate 41.7%, Bankroll $5040.63
+INFO:root:Hand 4600: Win Rate 41.5%, Bankroll $4793.43
+INFO:root:Hand 4700: Win Rate 41.6%, Bankroll $5532.54
+INFO:root:Hand 4800: Win Rate 41.5%, Bankroll $5035.01
+INFO:root:Hand 4900: Win Rate 41.5%, Bankroll $4432.46
+INFO:root:Hand 5000: Win Rate 41.4%, Bankroll $4167.40
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.4
+INFO:root:Total Profit: -5832.598349125113
+INFO:root:Final Bankroll: 4167.401650874904
+INFO:root:Max Bankroll: 10845.759629275986
+INFO:root:Min Bankroll: 4127.401650874904
+INFO:root:Return on Investment: -58.32598349125113
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 38.0%, Bankroll $9826.18
+INFO:root:Hand 200: Win Rate 42.0%, Bankroll $9790.25
+INFO:root:Hand 300: Win Rate 43.7%, Bankroll $10010.79
+INFO:root:Hand 400: Win Rate 44.2%, Bankroll $9736.88
+INFO:root:Hand 500: Win Rate 42.6%, Bankroll $9720.39
+INFO:root:Hand 600: Win Rate 43.7%, Bankroll $9706.37
+INFO:root:Hand 700: Win Rate 43.9%, Bankroll $9627.25
+INFO:root:Hand 800: Win Rate 43.0%, Bankroll $9545.36
+INFO:root:Hand 900: Win Rate 41.9%, Bankroll $9103.15
+INFO:root:Hand 1000: Win Rate 42.6%, Bankroll $9227.84
+INFO:root:Hand 1100: Win Rate 42.6%, Bankroll $9281.69
+INFO:root:Hand 1200: Win Rate 42.2%, Bankroll $8050.12
+INFO:root:Hand 1300: Win Rate 42.4%, Bankroll $9137.94
+INFO:root:Hand 1400: Win Rate 43.2%, Bankroll $10323.34
+INFO:root:Hand 1500: Win Rate 43.3%, Bankroll $11531.96
+INFO:root:Hand 1600: Win Rate 43.2%, Bankroll $10775.73
+INFO:root:Hand 1700: Win Rate 42.7%, Bankroll $10895.14
+INFO:root:Hand 1800: Win Rate 42.7%, Bankroll $10509.93
+INFO:root:Hand 1900: Win Rate 42.5%, Bankroll $10176.02
+INFO:root:Hand 2000: Win Rate 42.9%, Bankroll $11418.01
+INFO:root:Hand 2100: Win Rate 43.0%, Bankroll $11646.00
+INFO:root:Hand 2200: Win Rate 43.0%, Bankroll $11178.94
+INFO:root:Hand 2300: Win Rate 42.5%, Bankroll $10864.23
+INFO:root:Hand 2400: Win Rate 42.7%, Bankroll $10769.15
+INFO:root:Hand 2500: Win Rate 43.0%, Bankroll $13442.79
+INFO:root:Hand 2600: Win Rate 42.8%, Bankroll $12559.97
+INFO:root:Hand 2700: Win Rate 42.8%, Bankroll $12667.89
+INFO:root:Hand 2800: Win Rate 42.6%, Bankroll $11816.39
+INFO:root:Hand 2900: Win Rate 42.3%, Bankroll $10965.62
+INFO:root:Hand 3000: Win Rate 42.6%, Bankroll $10933.34
+INFO:root:Hand 3100: Win Rate 42.5%, Bankroll $11021.15
+INFO:root:Hand 3200: Win Rate 42.2%, Bankroll $10685.07
+INFO:root:Hand 3300: Win Rate 42.2%, Bankroll $10627.58
+INFO:root:Hand 3400: Win Rate 42.1%, Bankroll $10128.79
+INFO:root:Hand 3500: Win Rate 42.1%, Bankroll $10109.16
+INFO:root:Hand 3600: Win Rate 42.0%, Bankroll $9705.18
+INFO:root:Hand 3700: Win Rate 42.1%, Bankroll $9230.68
+INFO:root:Hand 3800: Win Rate 42.0%, Bankroll $8910.55
+INFO:root:Hand 3900: Win Rate 41.8%, Bankroll $7195.41
+INFO:root:Hand 4000: Win Rate 41.8%, Bankroll $5727.69
+INFO:root:Hand 4100: Win Rate 42.0%, Bankroll $5850.87
+INFO:root:Hand 4200: Win Rate 42.0%, Bankroll $5754.84
+INFO:root:Hand 4300: Win Rate 42.1%, Bankroll $5709.15
+INFO:root:Hand 4400: Win Rate 42.3%, Bankroll $5868.53
+INFO:root:Hand 4500: Win Rate 42.1%, Bankroll $5793.74
+INFO:root:Hand 4600: Win Rate 42.1%, Bankroll $5928.92
+INFO:root:Hand 4700: Win Rate 42.2%, Bankroll $5587.33
+INFO:root:Hand 4800: Win Rate 42.3%, Bankroll $6149.17
+INFO:root:Hand 4900: Win Rate 42.3%, Bankroll $6368.87
+INFO:root:Hand 5000: Win Rate 42.2%, Bankroll $6643.21
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.24
+INFO:root:Total Profit: -3356.791088611736
+INFO:root:Final Bankroll: 6643.20891138826
+INFO:root:Max Bankroll: 13525.589182900385
+INFO:root:Min Bankroll: 5567.3346893580065
+INFO:root:Return on Investment: -33.56791088611736
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 34.0%, Bankroll $9728.05
+INFO:root:Hand 200: Win Rate 38.0%, Bankroll $9779.39
+INFO:root:Hand 300: Win Rate 42.7%, Bankroll $9942.44
+INFO:root:Hand 400: Win Rate 42.0%, Bankroll $9908.65
+INFO:root:Hand 500: Win Rate 41.0%, Bankroll $9789.85
+INFO:root:Hand 600: Win Rate 40.0%, Bankroll $9200.34
+INFO:root:Hand 700: Win Rate 40.3%, Bankroll $8879.53
+INFO:root:Hand 800: Win Rate 41.0%, Bankroll $8980.39
+INFO:root:Hand 900: Win Rate 40.7%, Bankroll $8751.44
+INFO:root:Hand 1000: Win Rate 40.7%, Bankroll $8245.41
+INFO:root:Hand 1100: Win Rate 41.3%, Bankroll $8120.00
+INFO:root:Hand 1200: Win Rate 42.2%, Bankroll $8254.39
+INFO:root:Hand 1300: Win Rate 41.8%, Bankroll $7298.22
+INFO:root:Hand 1400: Win Rate 41.6%, Bankroll $7234.29
+INFO:root:Hand 1500: Win Rate 41.8%, Bankroll $7138.49
+INFO:root:Hand 1600: Win Rate 42.5%, Bankroll $7836.11
+INFO:root:Hand 1700: Win Rate 42.1%, Bankroll $7663.78
+INFO:root:Hand 1800: Win Rate 41.7%, Bankroll $7387.49
+INFO:root:Hand 1900: Win Rate 41.8%, Bankroll $7324.36
+INFO:root:Hand 2000: Win Rate 41.9%, Bankroll $7242.08
+INFO:root:Hand 2100: Win Rate 41.3%, Bankroll $6923.68
+INFO:root:Hand 2200: Win Rate 41.3%, Bankroll $7139.29
+INFO:root:Hand 2300: Win Rate 41.0%, Bankroll $6761.50
+INFO:root:Hand 2400: Win Rate 40.8%, Bankroll $6540.64
+INFO:root:Hand 2500: Win Rate 40.9%, Bankroll $6913.34
+INFO:root:Hand 2600: Win Rate 41.0%, Bankroll $7187.76
+INFO:root:Hand 2700: Win Rate 40.7%, Bankroll $6810.77
+INFO:root:Hand 2800: Win Rate 40.9%, Bankroll $7146.53
+INFO:root:Hand 2900: Win Rate 41.0%, Bankroll $7254.56
+INFO:root:Hand 3000: Win Rate 41.2%, Bankroll $7377.91
+INFO:root:Hand 3100: Win Rate 41.0%, Bankroll $7127.55
+INFO:root:Hand 3200: Win Rate 41.2%, Bankroll $7505.91
+INFO:root:Hand 3300: Win Rate 41.4%, Bankroll $8108.59
+INFO:root:Hand 3400: Win Rate 41.4%, Bankroll $7856.05
+INFO:root:Hand 3500: Win Rate 41.6%, Bankroll $8004.96
+INFO:root:Hand 3600: Win Rate 41.5%, Bankroll $7931.06
+INFO:root:Hand 3700: Win Rate 41.6%, Bankroll $8156.40
+INFO:root:Hand 3800: Win Rate 41.7%, Bankroll $7929.14
+INFO:root:Hand 3900: Win Rate 41.6%, Bankroll $7193.62
+INFO:root:Hand 4000: Win Rate 41.5%, Bankroll $6674.17
+INFO:root:Hand 4100: Win Rate 41.6%, Bankroll $6705.72
+INFO:root:Hand 4200: Win Rate 41.5%, Bankroll $5809.93
+INFO:root:Hand 4300: Win Rate 41.6%, Bankroll $5457.58
+INFO:root:Hand 4400: Win Rate 41.5%, Bankroll $5379.55
+INFO:root:Hand 4500: Win Rate 41.6%, Bankroll $5479.72
+INFO:root:Hand 4600: Win Rate 41.6%, Bankroll $5620.08
+INFO:root:Hand 4700: Win Rate 41.6%, Bankroll $5600.00
+INFO:root:Hand 4800: Win Rate 41.6%, Bankroll $5671.81
+INFO:root:Hand 4900: Win Rate 41.6%, Bankroll $5295.61
+INFO:root:Hand 5000: Win Rate 41.6%, Bankroll $5274.96
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.64
+INFO:root:Total Profit: -4725.0402362352725
+INFO:root:Final Bankroll: 5274.959763764711
+INFO:root:Max Bankroll: 10370.8610901232
+INFO:root:Min Bankroll: 5017.103494189116
+INFO:root:Return on Investment: -47.25040236235272
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 49.0%, Bankroll $10242.44
+INFO:root:Hand 200: Win Rate 43.0%, Bankroll $9100.91
+INFO:root:Hand 300: Win Rate 40.7%, Bankroll $8520.81
+INFO:root:Hand 400: Win Rate 41.5%, Bankroll $8689.84
+INFO:root:Hand 500: Win Rate 41.6%, Bankroll $8532.54
+INFO:root:Hand 600: Win Rate 41.5%, Bankroll $8263.10
+INFO:root:Hand 700: Win Rate 41.6%, Bankroll $8333.20
+INFO:root:Hand 800: Win Rate 42.2%, Bankroll $8121.36
+INFO:root:Hand 900: Win Rate 42.0%, Bankroll $8712.14
+INFO:root:Hand 1000: Win Rate 42.2%, Bankroll $8747.27
+INFO:root:Hand 1100: Win Rate 42.4%, Bankroll $9297.72
+INFO:root:Hand 1200: Win Rate 42.8%, Bankroll $9388.00
+INFO:root:Hand 1300: Win Rate 42.8%, Bankroll $9366.40
+INFO:root:Hand 1400: Win Rate 42.9%, Bankroll $9447.35
+INFO:root:Hand 1500: Win Rate 42.3%, Bankroll $9344.05
+INFO:root:Hand 1600: Win Rate 42.4%, Bankroll $9983.91
+INFO:root:Hand 1700: Win Rate 42.2%, Bankroll $10025.34
+INFO:root:Hand 1800: Win Rate 42.6%, Bankroll $10341.32
+INFO:root:Hand 1900: Win Rate 42.5%, Bankroll $10288.52
+INFO:root:Hand 2000: Win Rate 42.4%, Bankroll $9667.55
+INFO:root:Hand 2100: Win Rate 42.6%, Bankroll $9562.29
+INFO:root:Hand 2200: Win Rate 42.9%, Bankroll $9572.87
+INFO:root:Hand 2300: Win Rate 43.0%, Bankroll $10023.69
+INFO:root:Hand 2400: Win Rate 43.3%, Bankroll $9943.73
+INFO:root:Hand 2500: Win Rate 42.9%, Bankroll $8539.31
+INFO:root:Hand 2600: Win Rate 42.9%, Bankroll $7970.21
+INFO:root:Hand 2700: Win Rate 42.9%, Bankroll $7994.09
+INFO:root:Hand 2800: Win Rate 42.9%, Bankroll $7924.92
+INFO:root:Hand 2900: Win Rate 42.8%, Bankroll $7367.83
+INFO:root:Hand 3000: Win Rate 43.1%, Bankroll $7957.09
+INFO:root:Hand 3100: Win Rate 43.0%, Bankroll $6613.32
+INFO:root:Hand 3200: Win Rate 43.1%, Bankroll $7165.62
+INFO:root:Hand 3300: Win Rate 43.0%, Bankroll $6911.11
+INFO:root:Hand 3400: Win Rate 43.1%, Bankroll $7113.32
+INFO:root:Hand 3500: Win Rate 43.1%, Bankroll $6810.68
+INFO:root:Hand 3600: Win Rate 43.1%, Bankroll $6332.83
+INFO:root:Hand 3700: Win Rate 42.9%, Bankroll $6645.41
+INFO:root:Hand 3800: Win Rate 42.9%, Bankroll $6523.23
+INFO:root:Hand 3900: Win Rate 42.7%, Bankroll $6224.33
+INFO:root:Hand 4000: Win Rate 42.6%, Bankroll $5481.67
+INFO:root:Hand 4100: Win Rate 42.6%, Bankroll $5715.13
+INFO:root:Hand 4200: Win Rate 42.6%, Bankroll $5711.43
+INFO:root:Hand 4300: Win Rate 42.5%, Bankroll $6196.65
+INFO:root:Hand 4400: Win Rate 42.5%, Bankroll $6243.04
+INFO:root:Hand 4500: Win Rate 42.9%, Bankroll $6552.73
+INFO:root:Hand 4600: Win Rate 43.0%, Bankroll $7589.62
+INFO:root:Hand 4700: Win Rate 43.1%, Bankroll $7790.05
+INFO:root:Hand 4800: Win Rate 43.2%, Bankroll $6949.31
+INFO:root:Hand 4900: Win Rate 43.3%, Bankroll $7115.69
+INFO:root:Hand 5000: Win Rate 43.2%, Bankroll $6216.30
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 43.2
+INFO:root:Total Profit: -3783.6961170168743
+INFO:root:Final Bankroll: 6216.3038829831185
+INFO:root:Max Bankroll: 10769.352956338518
+INFO:root:Min Bankroll: 5146.129257001672
+INFO:root:Return on Investment: -37.83696117016874
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 35.0%, Bankroll $8624.24
+INFO:root:Hand 200: Win Rate 40.0%, Bankroll $8610.53
+INFO:root:Hand 300: Win Rate 41.3%, Bankroll $8728.67
+INFO:root:Hand 400: Win Rate 43.5%, Bankroll $8906.17
+INFO:root:Hand 500: Win Rate 43.8%, Bankroll $9058.88
+INFO:root:Hand 600: Win Rate 43.8%, Bankroll $10498.50
+INFO:root:Hand 700: Win Rate 44.0%, Bankroll $10863.99
+INFO:root:Hand 800: Win Rate 43.8%, Bankroll $10503.56
+INFO:root:Hand 900: Win Rate 43.0%, Bankroll $9094.82
+INFO:root:Hand 1000: Win Rate 43.0%, Bankroll $8806.28
+INFO:root:Hand 1100: Win Rate 42.6%, Bankroll $8724.96
+INFO:root:Hand 1200: Win Rate 42.8%, Bankroll $8677.90
+INFO:root:Hand 1300: Win Rate 43.0%, Bankroll $8988.04
+INFO:root:Hand 1400: Win Rate 42.6%, Bankroll $8819.35
+INFO:root:Hand 1500: Win Rate 42.5%, Bankroll $8320.98
+INFO:root:Hand 1600: Win Rate 42.2%, Bankroll $8058.02
+INFO:root:Hand 1700: Win Rate 42.7%, Bankroll $9082.38
+INFO:root:Hand 1800: Win Rate 42.3%, Bankroll $9530.33
+INFO:root:Hand 1900: Win Rate 42.4%, Bankroll $9415.26
+INFO:root:Hand 2000: Win Rate 42.1%, Bankroll $9134.57
+INFO:root:Hand 2100: Win Rate 42.1%, Bankroll $8924.67
+INFO:root:Hand 2200: Win Rate 41.9%, Bankroll $8108.18
+INFO:root:Hand 2300: Win Rate 41.5%, Bankroll $7949.87
+INFO:root:Hand 2400: Win Rate 41.5%, Bankroll $7508.65
+INFO:root:Hand 2500: Win Rate 41.7%, Bankroll $7735.53
+INFO:root:Hand 2600: Win Rate 41.5%, Bankroll $7088.54
+INFO:root:Hand 2700: Win Rate 41.5%, Bankroll $7034.65
+INFO:root:Hand 2800: Win Rate 41.6%, Bankroll $6933.81
+INFO:root:Hand 2900: Win Rate 41.6%, Bankroll $6867.81
+INFO:root:Hand 3000: Win Rate 41.6%, Bankroll $7046.75
+INFO:root:Hand 3100: Win Rate 41.8%, Bankroll $7204.71
+INFO:root:Hand 3200: Win Rate 41.6%, Bankroll $7228.77
+INFO:root:Hand 3300: Win Rate 41.6%, Bankroll $7277.41
+INFO:root:Hand 3400: Win Rate 41.6%, Bankroll $7260.69
+INFO:root:Hand 3500: Win Rate 41.5%, Bankroll $6905.65
+INFO:root:Hand 3600: Win Rate 41.7%, Bankroll $7019.91
+INFO:root:Hand 3700: Win Rate 41.6%, Bankroll $7310.69
+INFO:root:Hand 3800: Win Rate 41.8%, Bankroll $7301.13
+INFO:root:Hand 3900: Win Rate 41.6%, Bankroll $7124.63
+INFO:root:Hand 4000: Win Rate 41.5%, Bankroll $6978.26
+INFO:root:Hand 4100: Win Rate 41.8%, Bankroll $7327.96
+INFO:root:Hand 4200: Win Rate 41.8%, Bankroll $7493.56
+INFO:root:Hand 4300: Win Rate 41.8%, Bankroll $7186.02
+INFO:root:Hand 4400: Win Rate 41.8%, Bankroll $7135.44
+INFO:root:Hand 4500: Win Rate 41.8%, Bankroll $7071.64
+INFO:root:Hand 4600: Win Rate 41.7%, Bankroll $6606.41
+INFO:root:Hand 4700: Win Rate 41.6%, Bankroll $6604.43
+INFO:root:Hand 4800: Win Rate 41.6%, Bankroll $6510.07
+INFO:root:Hand 4900: Win Rate 41.5%, Bankroll $5730.82
+INFO:root:Hand 5000: Win Rate 41.4%, Bankroll $5490.28
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 41.4
+INFO:root:Total Profit: -4509.720531573461
+INFO:root:Final Bankroll: 5490.279468426539
+INFO:root:Max Bankroll: 10948.987032707357
+INFO:root:Min Bankroll: 5475.279468426539
+INFO:root:Return on Investment: -45.097205315734605
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 46.0%, Bankroll $10113.93
+INFO:root:Hand 200: Win Rate 47.0%, Bankroll $10423.27
+INFO:root:Hand 300: Win Rate 45.0%, Bankroll $10468.93
+INFO:root:Hand 400: Win Rate 45.0%, Bankroll $10400.94
+INFO:root:Hand 500: Win Rate 45.0%, Bankroll $10112.64
+INFO:root:Hand 600: Win Rate 44.5%, Bankroll $9730.26
+INFO:root:Hand 700: Win Rate 44.1%, Bankroll $9754.73
+INFO:root:Hand 800: Win Rate 44.0%, Bankroll $9392.60
+INFO:root:Hand 900: Win Rate 44.1%, Bankroll $9573.49
+INFO:root:Hand 1000: Win Rate 44.7%, Bankroll $10623.84
+INFO:root:Hand 1100: Win Rate 44.2%, Bankroll $10669.69
+INFO:root:Hand 1200: Win Rate 44.2%, Bankroll $10729.83
+INFO:root:Hand 1300: Win Rate 43.5%, Bankroll $10373.80
+INFO:root:Hand 1400: Win Rate 43.2%, Bankroll $9674.41
+INFO:root:Hand 1500: Win Rate 42.7%, Bankroll $10068.48
+INFO:root:Hand 1600: Win Rate 42.7%, Bankroll $10348.54
+INFO:root:Hand 1700: Win Rate 42.5%, Bankroll $9800.00
+INFO:root:Hand 1800: Win Rate 42.6%, Bankroll $9762.73
+INFO:root:Hand 1900: Win Rate 42.5%, Bankroll $9302.26
+INFO:root:Hand 2000: Win Rate 42.6%, Bankroll $9329.87
+INFO:root:Hand 2100: Win Rate 42.5%, Bankroll $9103.84
+INFO:root:Hand 2200: Win Rate 42.8%, Bankroll $10436.24
+INFO:root:Hand 2300: Win Rate 42.9%, Bankroll $9522.77
+INFO:root:Hand 2400: Win Rate 43.0%, Bankroll $9522.59
+INFO:root:Hand 2500: Win Rate 43.2%, Bankroll $9786.05
+INFO:root:Hand 2600: Win Rate 43.3%, Bankroll $10499.32
+INFO:root:Hand 2700: Win Rate 43.6%, Bankroll $11076.85
+INFO:root:Hand 2800: Win Rate 43.2%, Bankroll $10220.49
+INFO:root:Hand 2900: Win Rate 43.3%, Bankroll $10046.34
+INFO:root:Hand 3000: Win Rate 43.4%, Bankroll $10082.44
+INFO:root:Hand 3100: Win Rate 43.1%, Bankroll $9888.03
+INFO:root:Hand 3200: Win Rate 43.1%, Bankroll $10281.54
+INFO:root:Hand 3300: Win Rate 43.1%, Bankroll $10194.92
+INFO:root:Hand 3400: Win Rate 43.0%, Bankroll $9164.55
+INFO:root:Hand 3500: Win Rate 42.9%, Bankroll $8987.33
+INFO:root:Hand 3600: Win Rate 43.1%, Bankroll $9385.56
+INFO:root:Hand 3700: Win Rate 43.4%, Bankroll $9587.98
+INFO:root:Hand 3800: Win Rate 43.2%, Bankroll $8554.32
+INFO:root:Hand 3900: Win Rate 43.3%, Bankroll $8486.98
+INFO:root:Hand 4000: Win Rate 43.1%, Bankroll $7823.62
+INFO:root:Hand 4100: Win Rate 43.2%, Bankroll $8080.21
+INFO:root:Hand 4200: Win Rate 43.0%, Bankroll $7564.03
+INFO:root:Hand 4300: Win Rate 43.0%, Bankroll $5839.49
+INFO:root:Hand 4400: Win Rate 43.0%, Bankroll $5902.17
+INFO:root:Hand 4500: Win Rate 43.1%, Bankroll $6076.03
+INFO:root:Hand 4600: Win Rate 43.0%, Bankroll $5983.96
+INFO:root:Hand 4700: Win Rate 43.1%, Bankroll $6116.36
+INFO:root:Hand 4800: Win Rate 43.1%, Bankroll $5897.34
+INFO:root:Hand 4900: Win Rate 43.1%, Bankroll $5919.71
+INFO:root:Hand 5000: Win Rate 43.2%, Bankroll $6047.60
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 43.16
+INFO:root:Total Profit: -3952.3985336098167
+INFO:root:Final Bankroll: 6047.601466390218
+INFO:root:Max Bankroll: 11127.53109964065
+INFO:root:Min Bankroll: 5677.968913363783
+INFO:root:Return on Investment: -39.523985336098164
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 46.0%, Bankroll $10261.25
+INFO:root:Hand 200: Win Rate 48.0%, Bankroll $10756.41
+INFO:root:Hand 300: Win Rate 44.7%, Bankroll $10719.57
+INFO:root:Hand 400: Win Rate 43.0%, Bankroll $10567.05
+INFO:root:Hand 500: Win Rate 42.0%, Bankroll $10386.15
+INFO:root:Hand 600: Win Rate 43.3%, Bankroll $10439.03
+INFO:root:Hand 700: Win Rate 41.7%, Bankroll $9437.76
+INFO:root:Hand 800: Win Rate 41.1%, Bankroll $8936.68
+INFO:root:Hand 900: Win Rate 40.4%, Bankroll $8274.47
+INFO:root:Hand 1000: Win Rate 39.8%, Bankroll $8104.36
+INFO:root:Hand 1100: Win Rate 39.1%, Bankroll $7188.23
+INFO:root:Hand 1200: Win Rate 38.8%, Bankroll $6945.98
+INFO:root:Hand 1300: Win Rate 38.2%, Bankroll $6488.37
+INFO:root:Hand 1400: Win Rate 38.8%, Bankroll $7068.09
+INFO:root:Hand 1500: Win Rate 39.1%, Bankroll $7396.00
+INFO:root:Hand 1600: Win Rate 39.8%, Bankroll $7412.02
+INFO:root:Hand 1700: Win Rate 39.4%, Bankroll $7207.99
+INFO:root:Hand 1800: Win Rate 39.8%, Bankroll $7511.30
+INFO:root:Hand 1900: Win Rate 39.5%, Bankroll $7016.48
+INFO:root:Hand 2000: Win Rate 39.6%, Bankroll $7148.61
+INFO:root:Hand 2100: Win Rate 40.2%, Bankroll $7377.33
+INFO:root:Hand 2200: Win Rate 40.3%, Bankroll $7695.99
+INFO:root:Hand 2300: Win Rate 40.6%, Bankroll $7927.13
+INFO:root:Hand 2400: Win Rate 40.6%, Bankroll $7819.13
+INFO:root:Hand 2500: Win Rate 40.5%, Bankroll $7301.97
+INFO:root:Hand 2600: Win Rate 40.8%, Bankroll $7761.32
+INFO:root:Hand 2700: Win Rate 40.6%, Bankroll $7452.67
+INFO:root:Hand 2800: Win Rate 40.9%, Bankroll $7706.15
+INFO:root:Hand 2900: Win Rate 41.1%, Bankroll $8099.57
+INFO:root:Hand 3000: Win Rate 41.1%, Bankroll $8150.21
+INFO:root:Hand 3100: Win Rate 41.1%, Bankroll $8054.46
+INFO:root:Hand 3200: Win Rate 41.0%, Bankroll $7924.93
+INFO:root:Hand 3300: Win Rate 41.3%, Bankroll $8238.01
+INFO:root:Hand 3400: Win Rate 41.5%, Bankroll $9033.01
+INFO:root:Hand 3500: Win Rate 41.6%, Bankroll $9379.71
+INFO:root:Hand 3600: Win Rate 41.6%, Bankroll $9121.01
+INFO:root:Hand 3700: Win Rate 41.6%, Bankroll $9006.44
+INFO:root:Hand 3800: Win Rate 41.5%, Bankroll $8911.44
+INFO:root:Hand 3900: Win Rate 41.5%, Bankroll $8893.48
+INFO:root:Hand 4000: Win Rate 41.6%, Bankroll $9067.78
+INFO:root:Hand 4100: Win Rate 41.5%, Bankroll $8706.29
+INFO:root:Hand 4200: Win Rate 41.7%, Bankroll $8920.91
+INFO:root:Hand 4300: Win Rate 41.6%, Bankroll $9088.04
+INFO:root:Hand 4400: Win Rate 41.7%, Bankroll $8995.27
+INFO:root:Hand 4500: Win Rate 42.0%, Bankroll $9471.95
+INFO:root:Hand 4600: Win Rate 41.9%, Bankroll $9539.50
+INFO:root:Hand 4700: Win Rate 41.9%, Bankroll $9359.05
+INFO:root:Hand 4800: Win Rate 41.9%, Bankroll $9564.43
+INFO:root:Hand 4900: Win Rate 41.9%, Bankroll $9571.26
+INFO:root:Hand 5000: Win Rate 42.0%, Bankroll $9709.14
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.02
+INFO:root:Total Profit: -290.8595617590665
+INFO:root:Final Bankroll: 9709.140438240947
+INFO:root:Max Bankroll: 11012.07055155504
+INFO:root:Min Bankroll: 6409.103989012751
+INFO:root:Return on Investment: -2.908595617590665
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 49.0%, Bankroll $10234.79
+INFO:root:Hand 200: Win Rate 43.5%, Bankroll $10249.08
+INFO:root:Hand 300: Win Rate 47.7%, Bankroll $10780.96
+INFO:root:Hand 400: Win Rate 46.8%, Bankroll $11262.61
+INFO:root:Hand 500: Win Rate 47.4%, Bankroll $11929.31
+INFO:root:Hand 600: Win Rate 45.5%, Bankroll $11734.77
+INFO:root:Hand 700: Win Rate 45.9%, Bankroll $11729.95
+INFO:root:Hand 800: Win Rate 45.2%, Bankroll $11515.85
+INFO:root:Hand 900: Win Rate 45.6%, Bankroll $11393.46
+INFO:root:Hand 1000: Win Rate 44.2%, Bankroll $10302.65
+INFO:root:Hand 1100: Win Rate 43.7%, Bankroll $9783.04
+INFO:root:Hand 1200: Win Rate 43.6%, Bankroll $9711.37
+INFO:root:Hand 1300: Win Rate 43.4%, Bankroll $9578.36
+INFO:root:Hand 1400: Win Rate 43.6%, Bankroll $9659.93
+INFO:root:Hand 1500: Win Rate 43.1%, Bankroll $9288.54
+INFO:root:Hand 1600: Win Rate 43.1%, Bankroll $9192.54
+INFO:root:Hand 1700: Win Rate 43.3%, Bankroll $9324.67
+INFO:root:Hand 1800: Win Rate 43.2%, Bankroll $9237.10
+INFO:root:Hand 1900: Win Rate 43.0%, Bankroll $9051.33
+INFO:root:Hand 2000: Win Rate 43.5%, Bankroll $9253.33
+INFO:root:Hand 2100: Win Rate 43.4%, Bankroll $9170.71
+INFO:root:Hand 2200: Win Rate 43.4%, Bankroll $9093.27
+INFO:root:Hand 2300: Win Rate 42.9%, Bankroll $8383.17
+INFO:root:Hand 2400: Win Rate 43.3%, Bankroll $8810.68
+INFO:root:Hand 2500: Win Rate 43.4%, Bankroll $8343.48
+INFO:root:Hand 2600: Win Rate 43.3%, Bankroll $8654.50
+INFO:root:Hand 2700: Win Rate 43.2%, Bankroll $8226.72
+INFO:root:Hand 2800: Win Rate 43.5%, Bankroll $8395.55
+INFO:root:Hand 2900: Win Rate 43.3%, Bankroll $7618.58
+INFO:root:Hand 3000: Win Rate 43.3%, Bankroll $7426.15
+INFO:root:Hand 3100: Win Rate 43.4%, Bankroll $7539.61
+INFO:root:Hand 3200: Win Rate 43.0%, Bankroll $7175.91
+INFO:root:Hand 3300: Win Rate 43.1%, Bankroll $7880.38
+INFO:root:Hand 3400: Win Rate 43.0%, Bankroll $7839.84
+INFO:root:Hand 3500: Win Rate 43.0%, Bankroll $7786.62
+INFO:root:Hand 3600: Win Rate 43.1%, Bankroll $8356.94
+INFO:root:Hand 3700: Win Rate 43.2%, Bankroll $8655.42
+INFO:root:Hand 3800: Win Rate 43.2%, Bankroll $8634.11
+INFO:root:Hand 3900: Win Rate 43.2%, Bankroll $8521.39
+INFO:root:Hand 4000: Win Rate 43.4%, Bankroll $8908.77
+INFO:root:Hand 4100: Win Rate 43.1%, Bankroll $8669.90
+INFO:root:Hand 4200: Win Rate 43.1%, Bankroll $8400.26
+INFO:root:Hand 4300: Win Rate 42.9%, Bankroll $8356.07
+INFO:root:Hand 4400: Win Rate 42.8%, Bankroll $8251.27
+INFO:root:Hand 4500: Win Rate 42.8%, Bankroll $7786.60
+INFO:root:Hand 4600: Win Rate 42.6%, Bankroll $7634.28
+INFO:root:Hand 4700: Win Rate 42.7%, Bankroll $7020.82
+INFO:root:Hand 4800: Win Rate 42.6%, Bankroll $6832.79
+INFO:root:Hand 4900: Win Rate 42.6%, Bankroll $6908.48
+INFO:root:Hand 5000: Win Rate 42.4%, Bankroll $6735.90
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.44
+INFO:root:Total Profit: -3264.1011554837155
+INFO:root:Final Bankroll: 6735.89884451628
+INFO:root:Max Bankroll: 12025.884311237232
+INFO:root:Min Bankroll: 6429.6344877142465
+INFO:root:Return on Investment: -32.641011554837156
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Starting simulation with basic strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 36.0%, Bankroll $9756.00
+INFO:root:Hand 200: Win Rate 34.5%, Bankroll $9481.39
+INFO:root:Hand 300: Win Rate 33.7%, Bankroll $9081.34
+INFO:root:Hand 400: Win Rate 33.8%, Bankroll $8904.97
+INFO:root:Hand 500: Win Rate 33.6%, Bankroll $8239.92
+INFO:root:Hand 600: Win Rate 35.0%, Bankroll $8156.26
+INFO:root:Hand 700: Win Rate 36.6%, Bankroll $8233.45
+INFO:root:Hand 800: Win Rate 36.9%, Bankroll $8155.23
+INFO:root:Hand 900: Win Rate 37.2%, Bankroll $8031.70
+INFO:root:Hand 1000: Win Rate 37.5%, Bankroll $7790.73
+INFO:root:Hand 1100: Win Rate 37.6%, Bankroll $7899.18
+INFO:root:Hand 1200: Win Rate 38.5%, Bankroll $7951.00
+INFO:root:Hand 1300: Win Rate 38.8%, Bankroll $7939.45
+INFO:root:Hand 1400: Win Rate 38.4%, Bankroll $7604.54
+INFO:root:Hand 1500: Win Rate 38.7%, Bankroll $7595.78
+INFO:root:Hand 1600: Win Rate 39.2%, Bankroll $7620.78
+INFO:root:Hand 1700: Win Rate 39.1%, Bankroll $7372.88
+INFO:root:Hand 1800: Win Rate 39.1%, Bankroll $7103.74
+INFO:root:Hand 1900: Win Rate 39.3%, Bankroll $7132.05
+INFO:root:Hand 2000: Win Rate 40.0%, Bankroll $7244.95
+INFO:root:Hand 2100: Win Rate 40.2%, Bankroll $7217.04
+INFO:root:Hand 2200: Win Rate 40.5%, Bankroll $7252.02
+INFO:root:Hand 2300: Win Rate 40.0%, Bankroll $6886.73
+INFO:root:Hand 2400: Win Rate 40.0%, Bankroll $6718.63
+INFO:root:Hand 2500: Win Rate 40.4%, Bankroll $6809.00
+INFO:root:Hand 2600: Win Rate 40.7%, Bankroll $7154.22
+INFO:root:Hand 2700: Win Rate 40.7%, Bankroll $7160.45
+INFO:root:Hand 2800: Win Rate 41.0%, Bankroll $7481.52
+INFO:root:Hand 2900: Win Rate 41.2%, Bankroll $7610.98
+INFO:root:Hand 3000: Win Rate 41.5%, Bankroll $7891.63
+INFO:root:Hand 3100: Win Rate 41.7%, Bankroll $7977.29
+INFO:root:Hand 3200: Win Rate 41.7%, Bankroll $7973.66
+INFO:root:Hand 3300: Win Rate 41.8%, Bankroll $7828.94
+INFO:root:Hand 3400: Win Rate 41.8%, Bankroll $7794.07
+INFO:root:Hand 3500: Win Rate 42.0%, Bankroll $7826.83
+INFO:root:Hand 3600: Win Rate 41.9%, Bankroll $7848.85
+INFO:root:Hand 3700: Win Rate 41.8%, Bankroll $7567.11
+INFO:root:Hand 3800: Win Rate 42.0%, Bankroll $7756.25
+INFO:root:Hand 3900: Win Rate 41.8%, Bankroll $7692.53
+INFO:root:Hand 4000: Win Rate 41.8%, Bankroll $7739.43
+INFO:root:Hand 4100: Win Rate 41.8%, Bankroll $7851.29
+INFO:root:Hand 4200: Win Rate 42.0%, Bankroll $7967.88
+INFO:root:Hand 4300: Win Rate 42.0%, Bankroll $7875.13
+INFO:root:Hand 4400: Win Rate 42.1%, Bankroll $8025.66
+INFO:root:Hand 4500: Win Rate 42.3%, Bankroll $8146.74
+INFO:root:Hand 4600: Win Rate 42.4%, Bankroll $8105.17
+INFO:root:Hand 4700: Win Rate 42.5%, Bankroll $8354.48
+INFO:root:Hand 4800: Win Rate 42.5%, Bankroll $8326.49
+INFO:root:Hand 4900: Win Rate 42.5%, Bankroll $8207.17
+INFO:root:Hand 5000: Win Rate 42.3%, Bankroll $7892.43
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.34
+INFO:root:Total Profit: -2107.570951487046
+INFO:root:Final Bankroll: 7892.429048512955
+INFO:root:Max Bankroll: 10017.003367003366
+INFO:root:Min Bankroll: 6657.98649770702
+INFO:root:Return on Investment: -21.075709514870457
+INFO:root:Starting simulation with counting strategy
+INFO:root:Initial bankroll: $10000.0
+INFO:root:Hand 100: Win Rate 44.0%, Bankroll $10081.73
+INFO:root:Hand 200: Win Rate 40.5%, Bankroll $9936.39
+INFO:root:Hand 300: Win Rate 42.0%, Bankroll $10030.15
+INFO:root:Hand 400: Win Rate 41.8%, Bankroll $9905.11
+INFO:root:Hand 500: Win Rate 42.8%, Bankroll $9812.97
+INFO:root:Hand 600: Win Rate 42.7%, Bankroll $9668.72
+INFO:root:Hand 700: Win Rate 42.6%, Bankroll $9603.04
+INFO:root:Hand 800: Win Rate 43.1%, Bankroll $9731.36
+INFO:root:Hand 900: Win Rate 42.6%, Bankroll $9631.36
+INFO:root:Hand 1000: Win Rate 42.5%, Bankroll $9667.93
+INFO:root:Hand 1100: Win Rate 42.8%, Bankroll $9646.63
+INFO:root:Hand 1200: Win Rate 43.3%, Bankroll $9655.11
+INFO:root:Hand 1300: Win Rate 43.8%, Bankroll $9971.14
+INFO:root:Hand 1400: Win Rate 43.8%, Bankroll $9988.72
+INFO:root:Hand 1500: Win Rate 43.8%, Bankroll $9943.93
+INFO:root:Hand 1600: Win Rate 43.6%, Bankroll $9546.15
+INFO:root:Hand 1700: Win Rate 43.3%, Bankroll $9467.29
+INFO:root:Hand 1800: Win Rate 43.4%, Bankroll $9563.00
+INFO:root:Hand 1900: Win Rate 43.8%, Bankroll $9795.62
+INFO:root:Hand 2000: Win Rate 43.9%, Bankroll $9722.64
+INFO:root:Hand 2100: Win Rate 43.7%, Bankroll $9662.21
+INFO:root:Hand 2200: Win Rate 44.2%, Bankroll $9931.92
+INFO:root:Hand 2300: Win Rate 44.2%, Bankroll $9896.81
+INFO:root:Hand 2400: Win Rate 44.0%, Bankroll $9711.90
+INFO:root:Hand 2500: Win Rate 44.0%, Bankroll $9766.36
+INFO:root:Hand 2600: Win Rate 43.8%, Bankroll $9566.88
+INFO:root:Hand 2700: Win Rate 43.6%, Bankroll $9417.20
+INFO:root:Hand 2800: Win Rate 43.5%, Bankroll $9314.92
+INFO:root:Hand 2900: Win Rate 43.4%, Bankroll $9098.95
+INFO:root:Hand 3000: Win Rate 43.5%, Bankroll $9249.39
+INFO:root:Hand 3100: Win Rate 43.3%, Bankroll $8994.17
+INFO:root:Hand 3200: Win Rate 43.3%, Bankroll $9100.26
+INFO:root:Hand 3300: Win Rate 43.3%, Bankroll $9001.01
+INFO:root:Hand 3400: Win Rate 43.2%, Bankroll $8978.95
+INFO:root:Hand 3500: Win Rate 43.0%, Bankroll $8830.14
+INFO:root:Hand 3600: Win Rate 43.0%, Bankroll $8686.49
+INFO:root:Hand 3700: Win Rate 42.9%, Bankroll $8700.07
+INFO:root:Hand 3800: Win Rate 43.1%, Bankroll $8827.17
+INFO:root:Hand 3900: Win Rate 42.9%, Bankroll $8634.36
+INFO:root:Hand 4000: Win Rate 42.8%, Bankroll $8368.33
+INFO:root:Hand 4100: Win Rate 42.9%, Bankroll $8461.82
+INFO:root:Hand 4200: Win Rate 42.9%, Bankroll $8394.90
+INFO:root:Hand 4300: Win Rate 42.7%, Bankroll $8160.44
+INFO:root:Hand 4400: Win Rate 42.8%, Bankroll $8121.86
+INFO:root:Hand 4500: Win Rate 42.7%, Bankroll $7894.98
+INFO:root:Hand 4600: Win Rate 42.7%, Bankroll $7801.87
+INFO:root:Hand 4700: Win Rate 42.8%, Bankroll $7844.74
+INFO:root:Hand 4800: Win Rate 42.8%, Bankroll $7774.93
+INFO:root:Hand 4900: Win Rate 42.8%, Bankroll $7796.77
+INFO:root:Hand 5000: Win Rate 42.8%, Bankroll $7634.32
+INFO:root:Hands Played: 5000
+INFO:root:Win Rate: 42.78
+INFO:root:Total Profit: -2365.6825457354553
+INFO:root:Final Bankroll: 7634.317454264525
+INFO:root:Max Bankroll: 10167.639336435543
+INFO:root:Min Bankroll: 7615.611794704333
+INFO:root:Return on Investment: -23.656825457354554
